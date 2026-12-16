@@ -360,7 +360,6 @@ collections:
     visible_shared: monthly(22)
     limit: 300
     letterboxd_list:
-      - https://letterboxd.com/pablum/list/movies-with-aliens-im-going-to-force-my-alien/
       - https://letterboxd.com/pandemic/list/movies-with-aliens/
       - https://letterboxd.com/zaragwen/list/movies-with-aliens-in-them/
 

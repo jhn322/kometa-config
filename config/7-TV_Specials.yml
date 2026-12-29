@@ -102,7 +102,7 @@ collections:
       list_minimum: 1
     smart_label: viewed.desc
     file_poster: config/posters/Favorite.png
-    summary: The most favorite TV shows on Plex by users the past 2 months.
+    summary: The most popular TV shows on Plex by users the past 2 months.
 
   Longest: # Longest TV shows on plex
     template: { name: Special }

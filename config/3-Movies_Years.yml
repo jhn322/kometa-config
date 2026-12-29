@@ -389,6 +389,7 @@ collections:
       all:
         year: 2026
         audience_rating.gte: 7.0
+
 # Uncomment in the future
 #Best of 2027:
 #template: { name: Year }

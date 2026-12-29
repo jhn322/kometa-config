@@ -302,3 +302,58 @@ collections:
       all:
         year: 2024
         audience_rating.gte: 7.8
+
+  Best of 2025:
+    template: { name: Year }
+    file_poster: config/posters/Best of 2025.png
+    visible_shared: range(04/16-04/22)
+    plex_search:
+      all:
+        year: 2025
+        audience_rating.gte: 7.8
+
+  Best of 2026:
+    template: { name: Year }
+    file_poster: config/posters/Best of 2026.png
+    visible_shared: range(04/16-04/22)
+    plex_search:
+      all:
+        year: 2026
+        audience_rating.gte: 7.8
+
+# Uncomment in the future
+# Best of 2027:
+#   template: { name: Year }
+#   file_poster: config/posters/Best of 2027.png
+#   visible_shared: range(04/16-04/22)
+#   plex_search:
+#     all:
+#       year: 2027
+#       audience_rating.gte: 7.8
+
+# Best of 2028:
+#   template: { name: Year }
+#   file_poster: config/posters/Best of 2028.png
+#   visible_shared: range(04/16-04/22)
+#   plex_search:
+#     all:
+#       year: 2028
+#       audience_rating.gte: 7.8
+
+# Best of 2029:
+#   template: { name: Year }
+#   file_poster: config/posters/Best of 2029.png
+#   visible_shared: range(04/16-04/22)
+#   plex_search:
+#     all:
+#       year: 2029
+#       audience_rating.gte: 7.8
+
+# Best of 2030:
+#   template: { name: Year }
+#   file_poster: config/posters/Best of 2030.png
+#   visible_shared: range(04/16-04/22)
+#   plex_search:
+#     all:
+#       year: 2030
+#       audience_rating.gte: 7.8

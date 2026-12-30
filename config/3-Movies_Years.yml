@@ -3,14 +3,22 @@
 #####################################################
 templates:
   Decade:
-    smart_label: audience_rating.desc
+    smart_filter:
+      sort_by: audience_rating.desc
+      validate: false
+      all:
+        country.not: india
     sync_mode: sync
     sort_title: zzz_<<collection_name>>
     summary: Best movies of the decade with a minimum of 7.0 IMDb Rating.
     visible_library: false
 
   Year:
-    smart_label: audience_rating.desc
+    smart_filter:
+      sort_by: audience_rating.desc
+      validate: false
+      all:
+        country.not: india
     sync_mode: sync
     sort_title: zzzz_<<collection_name>>
     summary: Best movies of the year with a minimum of 7.0 IMDb Rating.

@@ -164,7 +164,7 @@ overlays:
       - 576P
       - 480P
       - 240P
-    plex_search:
+    library_search:
       all:
         resolution.regex: "(?i)2160|4k"
         hdr: true
@@ -185,7 +185,7 @@ overlays:
       - 576P
       - 480P
       - 240P
-    plex_search:
+    library_search:
       all:
         resolution.regex: "(?i)2160|4k"
     filters:
@@ -206,7 +206,7 @@ overlays:
       - 576P
       - 480P
       - 240P
-    plex_search:
+    library_search:
       all:
         resolution.regex: "(?i)2160|4k"
         hdr: true
@@ -226,7 +226,7 @@ overlays:
       - 576P
       - 480P
       - 240P
-    plex_search:
+    library_search:
       all:
         resolution.regex: "(?i)2160|4k"
         hdr: false
@@ -246,7 +246,7 @@ overlays:
       - 576P
       - 480P
       - 240P
-    plex_search:
+    library_search:
       all:
         resolution.regex: "(?i)1080|2k"
     filters:
@@ -262,7 +262,7 @@ overlays:
       - 576P
       - 480P
       - 240P
-    plex_search:
+    library_search:
       all:
         resolution.regex: "(?i)1080|2k"
     filters:
@@ -280,7 +280,7 @@ overlays:
       - 576P
       - 480P
       - 240P
-    plex_search:
+    library_search:
       all:
         resolution.regex: "(?i)1080|2k"
         hdr: true
@@ -296,7 +296,7 @@ overlays:
   #     - 576P
   #     - 480P
   #     - 240P
-  #   plex_search:
+  #   library_search:
   #     all:
   #       resolution: 1080p
   #   filters:
@@ -310,7 +310,7 @@ overlays:
   #     - 576P
   #     - 480P
   #     - 240P
-  #   plex_search:
+  #   library_search:
   #     all:
   #       resolution: 720p
 
@@ -320,7 +320,7 @@ overlays:
   #   suppress_overlays:
   #     - 480P
   #     - 240P
-  #   plex_search:
+  #   library_search:
   #     all:
   #       resolution: 576p
 
@@ -329,13 +329,13 @@ overlays:
   #     - name: 480PSD
   #   suppress_overlays:
   #     - 240P
-  #   plex_search:
+  #   library_search:
   #     all:
   #       resolution: 480p
 
   # 240P:
   #   template:
   #     - name: 240PSD
-  #   plex_search:
+  #   library_search:
   #     all:
   #       resolution: sd

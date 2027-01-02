@@ -38,7 +38,7 @@ collections:
     summary: A collection of TV Shows in SD, 480p and 576p quality.
     sort_title: zz__1480P+
     file_poster: config/posters/480P+.png
-    plex_search:
+    library_search:
       any:
         resolution:
           - SD
@@ -50,7 +50,7 @@ collections:
     summary: A collection of TV Shows in 720p quality.
     sort_title: zz__1720P
     file_poster: config/posters/720P.png
-    plex_search:
+    library_search:
       all:
         resolution: 720p
 
@@ -59,7 +59,7 @@ collections:
     summary: A collection of TV Shows in 1080p quality.
     sort_title: zz__31080P
     file_poster: config/posters/1080P.png
-    plex_search:
+    library_search:
       all:
         resolution: 1080p
 
@@ -69,7 +69,7 @@ collections:
     visible_library: weekly(tuesday|saturday)
     sort_title: zz__42160P
     file_poster: config/posters/2160P.png
-    plex_search:
+    library_search:
       all:
         resolution: 4K
 
@@ -78,7 +78,7 @@ collections:
     summary: A collection of TV Shows in HDR10+ and Dolby Vision.
     visible_library: weekly(wednesday|friday)
     file_poster: config/posters/DV-HDR.png
-    plex_search:
+    library_search:
       all:
         hdr: true
 

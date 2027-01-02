@@ -1310,7 +1310,7 @@ collections:
     file_poster: config/posters/China.png
     visible_shared: range(09/04-09/12)
     letterboxd_list: https://letterboxd.com/antoniefish/list/china/
-    plex_search:
+    library_search:
       any:
         audio_language: zh
 
@@ -1320,7 +1320,7 @@ collections:
     file_poster: config/posters/France.png
     visible_shared: range(04/14-04/22)
     letterboxd_list: https://letterboxd.com/screeningnotes/list/france/
-    plex_search:
+    library_search:
       any:
         audio_language: fr
 
@@ -1330,7 +1330,7 @@ collections:
     file_poster: config/posters/Germany.png
     visible_shared: range(10/14-10/22)
     letterboxd_list: https://letterboxd.com/timonist/list/germany/
-    plex_search:
+    library_search:
       any:
         audio_language: de
 
@@ -1340,7 +1340,7 @@ collections:
     file_poster: config/posters/India.png
     visible_shared: range(06/14-06/22)
     letterboxd_list: https://letterboxd.com/purecinema1/list/india/
-    plex_search:
+    library_search:
       any:
         audio_language: hi
 
@@ -1350,7 +1350,7 @@ collections:
     file_poster: config/posters/Italy.png
     visible_shared: range(11/14-11/22)
     letterboxd_list: https://letterboxd.com/screeningnotes/list/italy/
-    plex_search:
+    library_search:
       any:
         audio_language: it
 
@@ -1360,7 +1360,7 @@ collections:
     visible_shared: range(09/14-09/22)
     file_poster: config/posters/Japan.png
     letterboxd_list: https://letterboxd.com/purecinema1/list/japan/
-    plex_search:
+    library_search:
       any:
         audio_language: ja
 
@@ -1370,7 +1370,7 @@ collections:
     visible_shared: range(07/14-07/22)
     summary: Some of the best movies made in South Korea.
     letterboxd_list: https://letterboxd.com/mrjago/list/south-korea/
-    plex_search:
+    library_search:
       any:
         audio_language: ko
 
@@ -1380,7 +1380,7 @@ collections:
     visible_shared: range(03/14-03/22)
     file_poster: config/posters/Sweden.png
     letterboxd_list: https://letterboxd.com/purecinema1/list/sweden/
-    plex_search:
+    library_search:
       any:
         audio_language: sv
 
@@ -1390,6 +1390,6 @@ collections:
     file_poster: config/posters/Spain.png
     visible_shared: range(05/14-05/22)
     letterboxd_list: https://letterboxd.com/purecinema1/list/spain/
-    plex_search:
+    library_search:
       any:
         audio_language: es

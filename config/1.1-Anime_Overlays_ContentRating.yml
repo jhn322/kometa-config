@@ -3,7 +3,7 @@ templates:
   18+ ANIME:
     default:
       overlay: <<overlay_name>>
-    plex_search:
+    library_search:
       all:
         content_rating: TV-MA
     overlay:

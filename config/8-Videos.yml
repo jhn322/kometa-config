@@ -1,5 +1,5 @@
 ######################################################
-#                   VIDEOS 2.0                       #
+#                   VIDEOS 3.0                       #
 ######################################################
 templates:
   Videos:
@@ -13,7 +13,7 @@ collections:
     template: { name: Videos }
     summary: Opening sequence of every watched anime.
     file_poster: config/posters/Anime Opening.png
-    plex_search:
+    library_search:
       all:
         title: (OP)
 
@@ -21,7 +21,7 @@ collections:
     template: { name: Videos }
     summary: Ending sequence of every watched anime.
     file_poster: config/posters/Anime Ending.png
-    plex_search:
+    library_search:
       all:
         title: (ED)
 
@@ -29,7 +29,7 @@ collections:
     template: { name: Videos }
     summary: Live concerts.
     file_poster: config/posters/Concert Live.png
-    plex_search:
+    library_search:
       all:
         title: (Live)
 
@@ -37,7 +37,7 @@ collections:
     template: { name: Videos }
     summary: Opening sequence of every watched cartoon.
     file_poster: config/posters/Cartoon Intro.png
-    plex_search:
+    library_search:
       all:
         title: (Cartoon)
 
@@ -45,7 +45,7 @@ collections:
     template: { name: Videos }
     summary: CSGO edits by myself.
     file_poster: config/posters/CSGO Edit.png
-    plex_search:
+    library_search:
       all:
         title: (CSGO)
 
@@ -53,7 +53,7 @@ collections:
     template: { name: Videos }
     summary: CSS edits by myself.
     file_poster: config/posters/CSS Edit.png
-    plex_search:
+    library_search:
       all:
         title: (CSS)
 
@@ -61,6 +61,6 @@ collections:
     template: { name: Videos }
     summary: Opening sequence of every watched TV Show.
     file_poster: config/posters/TV Intro.png
-    plex_search:
+    library_search:
       all:
         title: (TV)

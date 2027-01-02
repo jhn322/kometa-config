@@ -6,7 +6,7 @@ templates:
   Separator:
     smart_label: random
     sync_mode: sync
-    plex_search:
+    library_search:
       all:
         artist_title: ConcernedApe
 

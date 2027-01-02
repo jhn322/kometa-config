@@ -104,69 +104,69 @@ overlays:
   # No-Danish-Subtitles:
   #   template:
   #     - name: No Danish Subtitles
-  #   plex_search:
+  #   library_search:
   #     all:
   #       subtitle_language.not: da
 
   # No-Dutch-Subtitles:
   #   template:
   #     - name: No Dutch Subtitles
-  #   plex_search:
+  #   library_search:
   #     all:
   #       subtitle_language.not: nl
 
   # No-English-Subtitles:
   #   template:
   #     - name: No English Subtitles
-  #   plex_search:
+  #   library_search:
   #     all:
   #       subtitle_language.not: en
 
   # No-French-Subtitles:
   #   template:
   #     - name: No French Subtitles
-  #   plex_search:
+  #   library_search:
   #     all:
   #       subtitle_language.not: fr
 
   # No-German-Subtitles:
   #   template:
   #     - name: No German Subtitles
-  #   plex_search:
+  #   library_search:
   #     all:
   #       subtitle_language.not: de
 
   # No-Italian-Subtitles:
   #   template:
   #     - name: No Italian Subtitles
-  #   plex_search:
+  #   library_search:
   #     all:
   #       subtitle_language.not: it
 
   # No-Norwegian-Subtitles:
   #   template:
   #     - name: No Norwegian Subtitles
-  #   plex_search:
+  #   library_search:
   #     all:
   #       subtitle_language.not: no
 
   # No-Portuguese-Subtitles:
   #   template:
   #     - name: No Portuguese Subtitles
-  #   plex_search:
+  #   library_search:
   #     all:
   #       subtitle_language.not: pt
 
   # No-Spanish-Subtitles:
   #   template:
   #     - name: No Spanish Subtitles
-  #   plex_search:
+  #   library_search:
   #     all:
   #       subtitle_language.not: es
 
   No-Swedish-Subtitles:
     template:
       - name: No Swedish Subtitles
-    plex_search:
+    library_search:
       all:
         subtitle_language.not: sv

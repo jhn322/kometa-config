@@ -75,7 +75,7 @@ overlays:
     template:
       name: Anime Ending Overlay
       weight: 100
-    plex_search:
+    library_search:
       all:
         title: (ED)
 
@@ -83,7 +83,7 @@ overlays:
     template:
       name: Anime Opening Overlay
       weight: 100
-    plex_search:
+    library_search:
       all:
         title: (OP)
 
@@ -91,7 +91,7 @@ overlays:
     template:
       name: Cartoon Intro Overlay
       weight: 100
-    plex_search:
+    library_search:
       all:
         title: (Cartoon)
 
@@ -99,7 +99,7 @@ overlays:
     template:
       name: Concert Live Overlay
       weight: 100
-    plex_search:
+    library_search:
       all:
         title: (Live)
 
@@ -107,7 +107,7 @@ overlays:
     template:
       name: CSGO Edit Overlay
       weight: 100
-    plex_search:
+    library_search:
       all:
         title: (CSGO)
 
@@ -115,7 +115,7 @@ overlays:
     template:
       name: CSS Edit Overlay
       weight: 100
-    plex_search:
+    library_search:
       all:
         title: (CSS)
 
@@ -123,6 +123,6 @@ overlays:
     template:
       name: TV Intro Overlay
       weight: 100
-    plex_search:
+    library_search:
       all:
         title: (TV)

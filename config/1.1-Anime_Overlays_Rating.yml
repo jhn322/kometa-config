@@ -17,7 +17,7 @@ templates:
       rating_type: audience_rating
     collection_level: <<overlay_level>>
     overlay:
-      name: text(<<rating_type>>)
+      name: text(<<mdb_myanimelist_rating>>)
       weight: <<weight>>
       font: fonts/Inter-Medium.ttf
       font_size: 60
@@ -32,7 +32,7 @@ overlays:
     template:
       name: MAL Overlay
       weight: 100
-    plex_search:
+    library_search:
       all:
         audience_rating.gte: 0.1
         audience_rating.lte: 10
@@ -41,7 +41,7 @@ overlays:
     template:
       name: Audience Rating
       weight: 100
-    plex_search:
+    library_search:
       all:
         audience_rating.gte: 0.1
         audience_rating.lte: 10

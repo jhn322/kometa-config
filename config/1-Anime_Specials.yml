@@ -48,7 +48,7 @@ collections:
     summary: Animes in SD, 480p and 576p quality.
     sort_title: zz___21_480P+
     file_poster: config/posters/480P+.png
-    plex_search:
+    library_search:
       any:
         resolution:
           - SD
@@ -60,7 +60,7 @@ collections:
     summary: Animes in 720p quality.
     sort_title: zz___22_720P
     file_poster: config/posters/720P.png
-    plex_search:
+    library_search:
       all:
         resolution: 720p
 
@@ -69,7 +69,7 @@ collections:
     summary: Animes in 1080p quality.
     sort_title: zz___23_1080P
     file_poster: config/posters/1080P.png
-    plex_search:
+    library_search:
       all:
         resolution: 1080p
 

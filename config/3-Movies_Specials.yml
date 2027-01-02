@@ -29,7 +29,7 @@ collections:
     visible_library: weekly(monday|wednesday)
     summary: A collection of movies in 4K.
     file_poster: config/posters/2160P.png
-    plex_search:
+    library_search:
       all:
         resolution: 4K
 
@@ -38,7 +38,7 @@ collections:
     visible_library: weekly(tuesday|thursday)
     summary: A collection of movies in HDR10+ and Dolby Vision.
     file_poster: config/posters/DV-HDR.png
-    plex_search:
+    library_search:
       all:
         hdr: true
 

@@ -1,5 +1,5 @@
 ######################################################
-#                  FRANCHISES 10.0                   #
+#                  FRANCHISES 11.0                   #
 ######################################################
 
 templates:
@@ -14,7 +14,7 @@ collections:
     template: { name: Franchise }
     summary: The Adventure Time universe is a popular animated fantasy franchise of interconnected TV shows that began with Adventure Time (2010), and later expanded through limited series and spin-offs including Adventure Time Distant Lands and Adventure Time Fionna and Cake, known for its imaginative world-building and emotional storytelling.
     file_poster: config/posters/Adventure Time.png
-    plex_search:
+    library_search:
       all:
         title: adventure time
 
@@ -22,7 +22,7 @@ collections:
     template: { name: Franchise }
     summary: Avatar is an animated television series set in a world where certain people are born with the ability to manipulate one of the four classical elements water, earth, fire, and air. The series follows the story of Aang, the last surviving Airbender and the Avatar, a person capable of bending all four elements and tasked with maintaining balance in the world.
     file_poster: config/posters/Avatar Universe.png
-    plex_search:
+    library_search:
       any:
         title:
           - avatar
@@ -32,7 +32,7 @@ collections:
     template: { name: Franchise }
     summary: A criminal anthology series is a TV show where each episode is a self-contained story with a unique plot and characters by Netflix.
     file_poster: config/posters/Criminal.png
-    plex_search:
+    library_search:
       all:
         title: criminal
 
@@ -40,7 +40,7 @@ collections:
     template: { name: Franchise }
     summary: The CSI (Crime Scene Investigation) TV franchise is a highly successful and influential series of crime procedural dramas that has captivated audiences worldwide. It was created by Anthony E. Zuiker and originally premiered in 2000.
     file_poster: config/posters/CSI.png
-    plex_search:
+    library_search:
       all:
         title: CSI
 
@@ -52,7 +52,7 @@ collections:
       - https://mdblist.com/lists/benbaharom/dc-comics-d34o9i6d0u
       - https://mdblist.com/lists/benmortimer13/dc-shows
       - https://mdblist.com/lists/jarvis-14749120/dc-animated-tv-shows
-    plex_search:
+    library_search:
       any:
         title:
           - fantastic four
@@ -72,7 +72,7 @@ collections:
     template: { name: Franchise }
     summary: Dexter follows a Miami forensic blood-spatter analyst who secretly lives as a vigilante serial killer, targeting criminals who evade justice. The series explores his struggle to balance a normal life with his dark urge to kill, guided by a strict moral code.
     file_poster: config/posters/Dexter.png
-    plex_search:
+    library_search:
       all:
         title: dexter
         genre.not: animation
@@ -82,7 +82,7 @@ collections:
     summary: Game of Thrones is an epic fantasy television series that aired on HBO. The show is based on the "A Song of Ice and Fire" novels by George R.R. Martin and is set in the fictional world of Westeros, where different noble families fight for control of the Iron Throne, which represents the ultimate power in the Seven Kingdoms.
     file_poster: config/posters/Game of Thrones.png
     tmdb_show: 224372
-    plex_search:
+    library_search:
       any:
         title:
           - game of thrones
@@ -93,7 +93,7 @@ collections:
     template: { name: Franchise }
     summary: He-Man is the alter ego of Prince Adam and also the twin brother of She-Ra. He-Man and his friends defend Eternia and the secrets of Castle Grayskull from the evil forces of Skeletor.
     file_poster: config/posters/He-Man and She-Ra.png
-    plex_search:
+    library_search:
       any:
         title:
           - he-man
@@ -108,7 +108,7 @@ collections:
       - https://mdblist.com/lists/stealthgyro/marvel-cinematic-universe-mcu
       - https://mdblist.com/lists/linvo/marvel-new-series
       - https://mdblist.com/lists/jarvis-14749120/marvel-animated-tv-shows
-    plex_search:
+    library_search:
       any:
         studio: Marvel
         title:
@@ -128,7 +128,7 @@ collections:
     tmdb_show:
       - 146176
       - 308014
-    plex_search:
+    library_search:
       all:
         title: money heist
 
@@ -136,7 +136,7 @@ collections:
     template: { name: Franchise }
     summary: The NCIS (Naval Criminal Investigative Service) TV franchise is a highly successful and enduring series of crime procedural dramas that focus on the investigations conducted by the fictional NCIS agency, which is responsible for solving crimes involving members of the United States Navy and Marine Corps.
     file_poster: config/posters/NCIS.png
-    plex_search:
+    library_search:
       all:
         title: NCIS
 
@@ -144,7 +144,7 @@ collections:
     template: { name: Franchise }
     summary: Charlie Brown is the central protagonist of the long-running comic strip Peanuts, syndicated in daily and Sunday newspapers in numerous countries all over the world.
     file_poster: config/posters/Peanuts.png
-    plex_search:
+    library_search:
       any:
         title:
           - charlie brown
@@ -154,7 +154,7 @@ collections:
     template: { name: Franchise }
     summary: BBC Planet is a series of natural history television programs produced by the British Broadcasting Corporation. Each show explores different aspects of the natural world and features stunning cinematography and in depth scientific explanations.
     file_poster: config/posters/Planet.png
-    plex_search:
+    library_search:
       all:
         title: planet
         network: BBC One
@@ -164,7 +164,7 @@ collections:
     template: { name: Franchise }
     summary: Power is an American crime drama television series that follows James St. Patrick, also known as "Ghost," a wealthy nightclub owner who leads a double life as a drug kingpin in New York City. The series explores themes of loyalty, family, power, and corruption.
     file_poster: config/posters/Power Universe.png
-    plex_search:
+    library_search:
       all:
         title: power
         genre: crime
@@ -175,7 +175,7 @@ collections:
     template: { name: Franchise }
     summary: Scooby-Doo is an American animated media franchise comprising many animated television series produced from 1969 to the present, as well as their derivative media.
     file_poster: config/posters/Scooby-Doo! TV.png
-    plex_search:
+    library_search:
       any:
         title:
           - scooby-doo
@@ -185,7 +185,7 @@ collections:
     template: { name: Franchise }
     summary: Sonic the Hedgehog is a Japanese video game series and media franchise created by Sega. The franchise follows Sonic, an anthropomorphic blue hedgehog who battles the evil Doctor Eggman, a mad scientist.
     file_poster: config/posters/Sonic TV.png
-    plex_search:
+    library_search:
       all:
         title: sonic
 
@@ -193,7 +193,7 @@ collections:
     template: { name: Franchise }
     summary: Stargate is a military science fiction media franchise based on the film directed by Roland Emmerich, which he co-wrote with producer Dean Devlin. The franchise is based on the idea of an alien Einstein–Rosen bridge device (the Stargate) that enables nearly instantaneous travel across the cosmos.
     file_poster: config/posters/Stargate.png
-    plex_search:
+    library_search:
       all:
         title: stargate
 
@@ -201,7 +201,7 @@ collections:
     template: { name: Franchise }
     summary: Star Trek is an American science fiction media franchise created by Gene Roddenberry, which began with the eponymous 1960s television series and quickly became a worldwide pop-culture phenomenon.
     file_poster: config/posters/Star Trek TV.png
-    plex_search:
+    library_search:
       all:
         title: star trek
 
@@ -212,7 +212,7 @@ collections:
     mdblist_list:
       - https://mdblist.com/lists/faler/star-wars-tv-show
       - https://mdblist.com/lists/docdrich/star-wars-shows
-    plex_search:
+    library_search:
       any:
         title:
           - bad batch
@@ -222,7 +222,7 @@ collections:
     template: { name: Franchise }
     summary: Teenage Mutant Ninja Turtles, commonly abbreviated as TMNT, is a media franchise created by the comic book artists Kevin Eastman and Peter Laird. It follows Leonardo, Donatello, Raphael and Michelangelo, four anthropomorphic turtle brothers trained in ninjutsu who fight evil in New York City.
     file_poster: config/posters/Teenage Mutant Ninja Turtles TV.png
-    plex_search:
+    library_search:
       all:
         title: teenage mutant ninja
 
@@ -230,7 +230,7 @@ collections:
     template: { name: Franchise }
     summary: Tom and Jerry is an American animated media franchise and series of comedy short films created in 1940 by William Hanna and Joseph Barbera. Best known for its 161 theatrical short films by Metro-Goldwyn-Mayer, the series centers on the rivalry between the titular characters of a cat named Tom and a mouse named Jerry.
     file_poster: config/posters/Tom and Jerry TV.png
-    plex_search:
+    library_search:
       all:
         title: tom jerry
 
@@ -238,7 +238,7 @@ collections:
     template: { name: Franchise }
     summary: Transformers is a media franchise produced by American toy company Hasbro and Japanese toy company Takara Tomy. It primarily follows the Autobots and the Decepticons, two alien robot factions at war that can transform into other forms, such as vehicles and animals.
     file_poster: config/posters/Transformers TV.png
-    plex_search:
+    library_search:
       all:
         title: transformers
 
@@ -246,7 +246,7 @@ collections:
     template: { name: Franchise }
     summary: Vikings is a historical drama television series that follows the legendary Norse hero Ragnar Lothbrok and his family as they navigate the treacherous waters of medieval Scandinavia. The show is loosely based on the sagas and legends of Viking warriors, raiders, and explorers who lived during the Viking Age.
     file_poster: config/posters/Vikings.png
-    plex_search:
+    library_search:
       all:
         title: vikings
 
@@ -254,7 +254,7 @@ collections:
     template: { name: Franchise }
     summary: The Walking Dead is a zombie apocalypse media franchise, including a comic book series, several television series, a web series, films, novels, video games, and various other media such as audio books and soundtracks. The original comic books were created by writer Robert Kirkman and artist Tony Moore, with Charlie Adlard joining shortly after its creation.
     file_poster: config/posters/The Walking Dead Universe.png
-    plex_search:
+    library_search:
       all:
         title: walking dead
 
@@ -262,7 +262,7 @@ collections:
     template: { name: Franchise }
     summary: The Witcher is a dark fantasy series, originally a series of books written by Polish author Andrzej Sapkowski, which has been adapted into various media, including a popular Netflix television series. The story follows Geralt of Rivia, a skilled monster hunter known as a "Witcher", as he navigates a world filled with danger, magic, and political intrigue.
     file_poster: config/posters/The Witcher.png
-    plex_search:
+    library_search:
       all:
         title: witcher
 
@@ -273,7 +273,7 @@ collections:
     tmdb_show:
       - 299167
       - 275188
-    plex_search:
+    library_search:
       any:
         title:
           - yellowstone
@@ -289,7 +289,7 @@ collections:
     tmdb_show:
       - 64073
       - 25831
-    plex_search:
+    library_search:
       any:
         title:
           - doctor who

@@ -188,7 +188,7 @@ overlays:
       - AAC
       - MP3
       - Opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex: '(?i)(?=.*\b(true[ .-]?hd))(?=.*\b(atmos(\b|\d)))'
 
@@ -212,7 +212,7 @@ overlays:
       - AAC
       - MP3
       - Opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex:
         - '(?i)((?=.*(dd[p+]|eac3|e[ ._-]?ac[ ._-]?3))(?=.*\b(atmos(\b|\d))))|(?=.*\b(ddpa(\b|\d)))'
@@ -235,7 +235,7 @@ overlays:
       - AAC
       - MP3
       - Opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex: '(?i)(?=.*\batmos(\b|\d))(?!.*(dd[p+]|eac3|e[ ._-]?ac[ ._-]?3|true[ .-]?hd))'
 
@@ -257,7 +257,7 @@ overlays:
       - AAC
       - MP3
       - Opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex: 'dts[-. ]?x(?!\d)'
 
@@ -277,7 +277,7 @@ overlays:
       - AAC
       - MP3
       - Opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex: '(?i)dts[ .-]?(ma\b|hd[ .-]?ma|hd)(?!china|r)'
 
@@ -296,7 +296,7 @@ overlays:
       - AAC
       - MP3
       - Opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex: "(?i)dts[ ._-]?(hd[. ]?)?(hr|hi)"
 
@@ -314,7 +314,7 @@ overlays:
       - AAC
       - MP3
       - Opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex: 'dts[-. ]?es\b'
 
@@ -331,7 +331,7 @@ overlays:
       - AAC
       - MP3
       - Opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex: '(?i)\bDTS(\b|\d)'
 
@@ -348,7 +348,7 @@ overlays:
       - AAC
       - MP3
       - Opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex: '(?i)(?=.*\btrue[ .-]?hd(\b|\d))(?!.*atmos)'
 
@@ -363,7 +363,7 @@ overlays:
       - AAC
       - MP3
       - Opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex: '(?i)(?=.*\b((dd[p+])|(dolby[ ._-]digital[ ._-]plus)|(eac3)|(e[ ._-]?ac[ ._-]?3))\b)(?!.*atmos)'
 
@@ -377,7 +377,7 @@ overlays:
       - AAC
       - MP3
       - Opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex: '(?i)\b(dd(?![p+])|ac3(?!.*e)|dolby(?!.*plus))(\b|\d)'
 
@@ -391,7 +391,7 @@ overlays:
       - AAC
       - MP3
       - Opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex: '(?i)\bflac(\b|\d)'
 
@@ -403,7 +403,7 @@ overlays:
       - AAC
       - MP3
       - Opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex: '(?i)\bl?pcm(\b|\d)'
 
@@ -414,7 +414,7 @@ overlays:
     suppress_overlays:
       - MP3
       - Opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex: '(?i)\b(aac|stereo|2\.0)\b'
 
@@ -424,7 +424,7 @@ overlays:
         slug: mp3
     suppress_overlays:
       - Opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex: '(?i)\bmp3(\b|\d)'
 
@@ -432,6 +432,6 @@ overlays:
     template:
       - name: Opus
         slug: opus
-    plex_all: true
+    library_all: true
     filters:
       audio_track_title.regex: '(?i)\b(?<!-)OPUS(\b|\d)'

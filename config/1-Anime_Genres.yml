@@ -57,7 +57,7 @@ collections:
     limit: 500
     file_poster: config/posters/Crime Anime.png
     summary: Crime animes is a genre that revolves around the action of a criminal mastermind. A Crime series will often revolve around the criminal himself, chronicling his rise and fall. Some Crime series will have a storyline that follows the criminal's victim, yet others follow the person in pursuit of the criminal. This genre tends to be fast paced with an air of mystery – this mystery can come from the plot or from the characters themselves.
-    plex_search:
+    library_search:
       all:
         genre: Crime
 
@@ -77,7 +77,7 @@ collections:
     limit: 500
     file_poster: config/posters/Family Anime.png
     summary: Family animes is a genre that is contains appropriate content for younger viewers. Family series aims to appeal not only to children, but to a wide range of ages. While the storyline may appeal to a younger audience, there are components of the series that are geared towards adults- such as witty jokes and humor. This genre may fall into many other genres, including comedy, adventure, fantasy, and animated film.
-    plex_search:
+    library_search:
       all:
         genre: Family
 
@@ -177,7 +177,7 @@ collections:
     limit: 500
     file_poster: config/posters/War Anime.png
     summary: War series is a genre that looks at the reality of war on a grand scale. They often focus on landmark battles as well as political issues within war. This genre usually focuses on a main character and his team of support, giving the audience an inside look into the gritty reality of war.
-    plex_search:
+    library_search:
       all:
         genre: War
 
@@ -187,7 +187,7 @@ collections:
     limit: 500
     file_poster: config/posters/Western Anime.png
     summary: Shows set in the wild west new and old era.
-    plex_search:
+    library_search:
       all:
         genre: Western
 
@@ -634,7 +634,7 @@ collections:
     template: { name: Subgenre False }
     file_poster: config/posters/Donghua.png
     summary: Chinese animation refers to animation made in China. In China and in Chinese, donghua describes all animated works, regardless of style or origin. However, outside of China and in English, donghua is colloquial for Chinese animation and refers specifically to animation produced in China.
-    plex_search:
+    library_search:
       any:
         network:
           - bilibili
@@ -1295,7 +1295,7 @@ collections:
     limit: 199
     file_poster: config/posters/Romantic Drama Anime.png
     summary: Romantic Drama series is a genre that explores the complex side of love. The plot usually centers around an obstacle that is preventing love between two people. The obstacles in Romantic Drama series can range from a family's disapproval, to forbidden love, to one's own psychological restraints. Many Romantic Dramas end with the lovers separating because of the enormity of the obstacle, the realization of incompatibility, or simply because of fate.
-    plex_search:
+    library_search:
       all:
         genre:
           - Romance
@@ -1307,7 +1307,7 @@ collections:
     limit: 199
     file_poster: config/posters/Romantic Comedy Anime.png
     summary: Romantic Comedy is a genre that attempts to catch the viewer’s heart with the combination of love and humor. This sub-genre is light-hearted and usually places the two protagonists in humorus situation. Romantic-Comedy series revolves around a romantic ideal, such as true love. In the end, the ideal triumphs over the situation or obstacle, thus creating a happy ending.
-    plex_search:
+    library_search:
       all:
         genre:
           - Romance

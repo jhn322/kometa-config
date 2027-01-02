@@ -14,7 +14,7 @@ overlays:
   Canceled:
     template:
       - name: Canceled TV
-    plex_all: true
+    library_all: true
     filters:
       tmdb_status:
         - canceled

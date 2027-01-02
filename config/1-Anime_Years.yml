@@ -21,7 +21,7 @@ collections:
   Best of 1940-1970s:
     template: { name: Decade }
     file_poster: config/posters/Best of 1940-1970s.png
-    plex_search:
+    library_search:
       all:
         year.gt: 1939
         year.lt: 1980
@@ -31,7 +31,7 @@ collections:
     template: { name: Decade }
     visible_library: weekly(tuesday|thursday)
     file_poster: config/posters/Best of 1980s.png
-    plex_search:
+    library_search:
       all:
         year.gt: 1979
         year.lt: 1990
@@ -41,7 +41,7 @@ collections:
     template: { name: Decade }
     visible_library: weekly(wednesday|friday)
     file_poster: config/posters/Best of 1990s.png
-    plex_search:
+    library_search:
       all:
         year.gt: 1989
         year.lt: 2000
@@ -51,7 +51,7 @@ collections:
     template: { name: Decade }
     visible_library: weekly(thursday|saturday)
     file_poster: config/posters/Best of 2000s.png
-    plex_search:
+    library_search:
       all:
         year.gt: 1999
         year.lt: 2010
@@ -61,7 +61,7 @@ collections:
     template: { name: Decade }
     visible_library: weekly(friday|sunday)
     file_poster: config/posters/Best of 2010s.png
-    plex_search:
+    library_search:
       all:
         year.gt: 2009
         year.lt: 2020
@@ -71,7 +71,7 @@ collections:
     template: { name: Decade }
     visible_library: weekly(monday|thursday)
     file_poster: config/posters/Best of 2020s.png
-    plex_search:
+    library_search:
       all:
         year.gt: 2019
         year.lt: 2030

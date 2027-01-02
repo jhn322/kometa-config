@@ -14,6 +14,6 @@ overlays:
   4K-REMUX:
     template:
       name: REMUX
-    plex_search:
+    library_search:
       all:
         resolution: 4K

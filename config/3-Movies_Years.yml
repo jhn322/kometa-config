@@ -1,5 +1,5 @@
 #####################################################
-#                   DECADES 10.0                    #
+#                   DECADES 11.0                    #
 #####################################################
 templates:
   Decade:
@@ -28,7 +28,7 @@ templates:
 collections:
   Best of 1920s:
     template: { name: Decade }
-    plex_search:
+    library_search:
       all:
         year.gt: 1919
         year.lt: 1930
@@ -38,7 +38,7 @@ collections:
 
   Best of 1930s:
     template: { name: Decade }
-    plex_search:
+    library_search:
       all:
         year.gt: 1929
         year.lt: 1940
@@ -48,7 +48,7 @@ collections:
 
   Best of 1940s:
     template: { name: Decade }
-    plex_search:
+    library_search:
       all:
         year.gt: 1939
         year.lt: 1950
@@ -58,7 +58,7 @@ collections:
 
   Best of 1950s:
     template: { name: Decade }
-    plex_search:
+    library_search:
       all:
         year.gt: 1949
         year.lt: 1960
@@ -69,7 +69,7 @@ collections:
   Best of 1960s:
     template: { name: Decade }
     visible_library: weekly(friday|sunday)
-    plex_search:
+    library_search:
       all:
         year.gt: 1959
         year.lt: 1970
@@ -81,7 +81,7 @@ collections:
   Best of 1970s:
     template: { name: Decade }
     visible_library: weekly(monday|thursday)
-    plex_search:
+    library_search:
       all:
         year.gt: 1969
         year.lt: 1980
@@ -93,7 +93,7 @@ collections:
   Best of 1980s:
     template: { name: Decade }
     visible_library: weekly(tuesday|friday)
-    plex_search:
+    library_search:
       all:
         year.gt: 1979
         year.lt: 1990
@@ -105,7 +105,7 @@ collections:
   Best of 1990s:
     template: { name: Decade }
     visible_library: weekly(wednesday|saturday)
-    plex_search:
+    library_search:
       all:
         year.gt: 1989
         year.lt: 2000
@@ -117,7 +117,7 @@ collections:
   Best of 2000s:
     template: { name: Decade }
     visible_library: weekly(tuesday|thursday)
-    plex_search:
+    library_search:
       all:
         year.gt: 1999
         year.lt: 2010
@@ -129,7 +129,7 @@ collections:
   Best of 2010s:
     template: { name: Decade }
     visible_library: weekly(wednesday|saturday)
-    plex_search:
+    library_search:
       all:
         year.gt: 2009
         year.lt: 2020
@@ -141,7 +141,7 @@ collections:
   Best of 2020s:
     template: { name: Decade }
     visible_library: weekly(monday|sunday)
-    plex_search:
+    library_search:
       all:
         year.gt: 2019
         year.lt: 2030
@@ -159,7 +159,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2000.png
     visible_shared: range(03/23-04/01)
-    plex_search:
+    library_search:
       all:
         year: 2000
         audience_rating.gte: 7.0
@@ -168,7 +168,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2001.png
     visible_shared: range(05/16-05/22)
-    plex_search:
+    library_search:
       all:
         year: 2001
         audience_rating.gte: 7.0
@@ -177,7 +177,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2002.png
     visible_shared: range(07/16-07/22)
-    plex_search:
+    library_search:
       all:
         year: 2002
         audience_rating.gte: 7.0
@@ -186,7 +186,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2003.png
     visible_shared: range(06/23-06/30)
-    plex_search:
+    library_search:
       all:
         year: 2003
         audience_rating.gte: 7.0
@@ -195,7 +195,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2004.png
     visible_shared: range(04/02-04/15)
-    plex_search:
+    library_search:
       all:
         year: 2004
         audience_rating.gte: 7.0
@@ -204,7 +204,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2005.png
     visible_shared: range(08/01-08/15)
-    plex_search:
+    library_search:
       all:
         year: 2005
         audience_rating.gte: 7.0
@@ -213,7 +213,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2006.png
     visible_shared: range(05/23-05/31)
-    plex_search:
+    library_search:
       all:
         year: 2006
         audience_rating.gte: 7.0
@@ -222,7 +222,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2007.png
     visible_shared: range(07/23-07/30)
-    plex_search:
+    library_search:
       all:
         year: 2007
         audience_rating.gte: 7.0
@@ -231,7 +231,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2008.png
     visible_shared: range(01/16-01/22)
-    plex_search:
+    library_search:
       all:
         year: 2008
         audience_rating.gte: 7.0
@@ -240,7 +240,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2009.png
     visible_shared: range(01/23-01/31)
-    plex_search:
+    library_search:
       all:
         year: 2009
         audience_rating.gte: 7.0
@@ -249,7 +249,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2010.png
     visible_shared: range(04/16-04/30)
-    plex_search:
+    library_search:
       all:
         year: 2010
         audience_rating.gte: 7.0
@@ -258,7 +258,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2011.png
     visible_shared: range(10/23-10/31)
-    plex_search:
+    library_search:
       all:
         year: 2011
         audience_rating.gte: 7.0
@@ -267,7 +267,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2012.png
     visible_shared: range(06/01-06/15)
-    plex_search:
+    library_search:
       all:
         year: 2012
         audience_rating.gte: 7.0
@@ -276,7 +276,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2013.png
     visible_shared: range(12/16-12/31)
-    plex_search:
+    library_search:
       all:
         year: 2013
         audience_rating.gte: 7.0
@@ -285,7 +285,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2014.png
     visible_shared: range(02/01-02/15)
-    plex_search:
+    library_search:
       all:
         year: 2014
         audience_rating.gte: 7.0
@@ -294,7 +294,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2015.png
     visible_shared: range(06/16-06/22)
-    plex_search:
+    library_search:
       all:
         year: 2015
         audience_rating.gte: 7.0
@@ -303,7 +303,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2016.png
     visible_shared: range(12/01-12/15)
-    plex_search:
+    library_search:
       all:
         year: 2016
         audience_rating.gte: 7.0
@@ -312,7 +312,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2017.png
     visible_shared: range(10/01-10/15)
-    plex_search:
+    library_search:
       all:
         year: 2017
         audience_rating.gte: 7.0
@@ -321,7 +321,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2018.png
     visible_shared: range(02/16-02/28)
-    plex_search:
+    library_search:
       all:
         year: 2018
         audience_rating.gte: 7.0
@@ -330,7 +330,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2019.png
     visible_shared: range(08/16-08/31)
-    plex_search:
+    library_search:
       all:
         year: 2019
         audience_rating.gte: 7.0
@@ -339,7 +339,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2020.png
     visible_shared: range(11/16-11/30)
-    plex_search:
+    library_search:
       all:
         year: 2020
         audience_rating.gte: 7.0
@@ -348,7 +348,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2021.png
     visible_shared: range(09/16-09/31)
-    plex_search:
+    library_search:
       all:
         year: 2021
         audience_rating.gte: 7.0
@@ -357,7 +357,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2022.png
     visible_shared: range(10/16-10/22)
-    plex_search:
+    library_search:
       all:
         year: 2022
         audience_rating.gte: 7.0
@@ -366,7 +366,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2023.png
     visible_shared: range(03/16-03/22)
-    plex_search:
+    library_search:
       all:
         year: 2023
         audience_rating.gte: 7.0
@@ -375,7 +375,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2024.png
     visible_shared: range(04/16-04/22)
-    plex_search:
+    library_search:
       all:
         year: 2024
         audience_rating.gte: 7.0
@@ -384,7 +384,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2025.png
     visible_shared: range(04/16-04/22)
-    plex_search:
+    library_search:
       all:
         year: 2025
         audience_rating.gte: 7.0
@@ -393,7 +393,7 @@ collections:
     template: { name: Year }
     file_poster: config/posters/Best of 2026.png
     visible_shared: range(04/16-04/22)
-    plex_search:
+    library_search:
       all:
         year: 2026
         audience_rating.gte: 7.0
@@ -403,7 +403,7 @@ collections:
 #template: { name: Year }
 # file_poster: config/posters/Best of 2027.png
 # visible_shared: range(04/16-04/22)
-# plex_search:
+# library_search:
 #   all:
 #     year: 2027
 #     audience_rating.gte: 7.0
@@ -412,7 +412,7 @@ collections:
 # template: { name: Year }
 # file_poster: config/posters/Best of 2028.png
 # visible_shared: range(04/16-04/22)
-# plex_search:
+# library_search:
 #   all:
 #     year: 2028
 #     audience_rating.gte: 7.0
@@ -421,7 +421,7 @@ collections:
 # template: { name: Year }
 # file_poster: config/posters/Best of 2029.png
 # visible_shared: range(04/16-04/22)
-# plex_search:
+# library_search:
 #   all:
 #     year: 2029
 #     audience_rating.gte: 7.0
@@ -430,7 +430,7 @@ collections:
 # template: { name: Year }
 # file_poster: config/posters/Best of 2030.png
 #   visible_shared: range(04/16-04/22)
-#   plex_search:
+#   library_search:
 #     all:
 #       year: 2030
 #       audience_rating.gte: 7.0

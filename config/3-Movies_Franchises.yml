@@ -1,5 +1,5 @@
 ######################################################
-#                   FRANCHISES 16.0                  #
+#                   FRANCHISES 17.0                  #
 ######################################################
 templates:
   Franchise:
@@ -19,7 +19,7 @@ collections:
     template: { name: Franchise }
     summary: 3:10 to Yuma is a 2007 American western action drama film directed by James Mangold and produced by Cathy Konrad. It is about a drought-impoverished rancher (Bale) who takes on the dangerous job of taking a notorious outlaw (Crowe) to justice.
     file_poster: config/posters/310 to Yuma.png
-    plex_search:
+    library_search:
       all:
         title: 3:10 yuma
 
@@ -72,7 +72,7 @@ collections:
     tmdb_collection:
       - 8091
       - 115762
-    plex_search:
+    library_search:
       all:
         title: prometheus
 
@@ -80,7 +80,7 @@ collections:
     template: { name: Franchise }
     summary: The Ace Ventura franchise, originally created by Jack Bernstein, consists of American detective-comedies, with two theatrical films, one made-for-television film, and one animated television series.
     file_poster: config/posters/Ace Ventura.png
-    plex_search:
+    library_search:
       all:
         title: ace ventura
 
@@ -88,7 +88,7 @@ collections:
     template: { name: Franchise }
     summary: The Addams Family is a fictional family created by American cartoonist Charles Addams. They originally appeared in a series of 150 unrelated single-panel cartoons, about half of which were originally published in The New Yorker over a 50-year period from their inception in 1938. They have since been adapted to other media, such as television, film, video games, comic books, a musical and merchandising.
     file_poster: config/posters/Addams Family.png
-    plex_search:
+    library_search:
       all:
         title: addams family
         genre.not: animation
@@ -115,7 +115,7 @@ collections:
     template: { name: Franchise }
     summary: All Dogs Go to Heaven is a animated musical fantasy comedy drama film series directed by Don Bluth and co-directed by Gary Goldman (his directorial debut) and Dan Kuenster.
     file_poster: config/posters/All Dogs Go to Heaven.png
-    plex_search:
+    library_search:
       all:
         title: all dogs go to heaven
 
@@ -129,7 +129,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/American Psycho.png
     summary: American Psycho is a 2000 psychological thriller film directed by Mary Harron and starring Christian Bale, Willem Dafoe, and Reese Witherspoon.
-    plex_search:
+    library_search:
       all:
         title: American psycho
 
@@ -149,7 +149,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Anaconda.png
     summary: The Anaconda movie series is a horror franchise consisting of four films.
-    plex_search:
+    library_search:
       all:
         title: anaconda
 
@@ -169,7 +169,7 @@ collections:
     template: { name: Franchise }
     summary: Angry Birds is a Finnish action-based media franchise created by Rovio Entertainment. The game series focuses on the eponymous flock of angry birds who try to save their eggs from green colored pigs.
     file_poster: config/posters/The Angry Birds.png
-    plex_search:
+    library_search:
       all:
         title: angry birds
 
@@ -195,7 +195,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Asterix & Obelix.png
     summary: The Asterix & Obelix movie series is based on the popular French comic book series by the same name, created by writer René Goscinny and artist Albert Uderzo. The series follows the adventures of two Gaulish warriors, Asterix and Obelix, who resist Roman occupation of their village with the help of a magic potion that grants superhuman strength.
-    plex_search:
+    library_search:
       all:
         title: Asterix
 
@@ -203,7 +203,7 @@ collections:
     template: { name: Franchise }
     summary: American Pie is a film series consisting of eight sex comedy films. American Pie, the first film in the series, was released by Universal Pictures in 1999. The film became a worldwide pop culture phenomenon and gained a cult following amongst young people.
     file_poster: config/posters/American Pie.jpg
-    plex_search:
+    library_search:
       all:
         title: american pie
         content_rating: R
@@ -218,7 +218,7 @@ collections:
     template: { name: Franchise }
     summary: A comedy film series from New Line Cinema released from 1997 to 2002 directed by Jay Roach, produced, written by and starring Mike Myers as both the title character and the main antagonist, Dr. Evil
     file_poster: config/posters/Austin Powers.jpg
-    plex_search:
+    library_search:
       all:
         title: austin powers
 
@@ -274,7 +274,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/The Blues Brothers.png
     summary: The Blues Brothers movies were directed by John Landis and were known for their high-energy musical performances, action-packed car chases, and irreverent humor. The films also helped to revive interest in classic rhythm and blues music and featured performances from some of the genre's most iconic musicians.
-    plex_search:
+    library_search:
       all:
         title: blues brothers
 
@@ -282,7 +282,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Battle Royale.png
     summary: The Battle Royale film was directed by Kinji Fukasaku and was adapted from a novel of the same name by Koushun Takami. The film was controversial for its graphic violence, particularly its depiction of teenagers killing each other, and was banned in several countries. However, it also garnered critical acclaim for its commentary on youth culture, authority, and societal pressures in Japan.
-    plex_search:
+    library_search:
       all:
         title: battle royale
 
@@ -290,7 +290,7 @@ collections:
     template: { name: Franchise }
     summary: Barefoot Gen is a Japanese historical manga series by Keiji Nakazawa. Loosely based on Nakazawa's own experiences as a Hiroshima survivor, the series begins in 1945 in and around Hiroshima, Japan, where the six-year-old boy Gen Nakaoka lives with his family.
     file_poster: config/posters/Barefoot Gen.png
-    plex_search:
+    library_search:
       all:
         title: barefoot gen
 
@@ -298,7 +298,7 @@ collections:
     template: { name: Franchise }
     summary: Belle and Sebastian is a 2013 French adventure drama film directed by Nicolas Vanier. It was based on the 1966 French novel Belle et Sébastien by Cécile Aubry, which in turn was based on the 1965 French TV series.
     file_poster: config/posters/Belle & Sebastian.jpeg
-    plex_search:
+    library_search:
       all:
         title: belle and sebastian
 
@@ -342,7 +342,7 @@ collections:
     template: { name: Franchise }
     summary: Back to the Future is a 1985 American science fiction film directed by Robert Zemeckis and written by Zemeckis and Bob Gale. It stars Michael J. Fox as teenager Marty McFly, who accidentally travels back in time to 1955, where he meets his future parents and becomes his mother's romantic interest.
     file_poster: config/posters/Back to the Future.jpeg
-    plex_search:
+    library_search:
       all:
         title: back to the future
 
@@ -374,7 +374,7 @@ collections:
     template: { name: Franchise }
     summary: Beverly Hills Cop is a 1984 American action comedy film directed by Martin Brest, written by Daniel Petrie Jr. and starring Eddie Murphy as Axel Foley, a street-smart Detroit cop who visits Beverly Hills, California to solve the murder of his best friend. Judge Reinhold, John Ashton, Ronny Cox, Lisa Eilbacher, Steven Berkoff and Jonathan Banks appear in supporting roles.
     file_poster: config/posters/Beverly Hills Cop.jpg
-    plex_search:
+    library_search:
       all:
         title: beverly hills cop
 
@@ -388,7 +388,7 @@ collections:
     template: { name: Franchise }
     summary: Bill & Ted is an American buddy comedy sci-fi film series created by Chris Matheson and Ed Solomon. It features Bill S. Preston Esq. and Ted, two metalhead slacker friends who travel through time.
     file_poster: config/posters/Bill & Ted.jpg
-    plex_search:
+    library_search:
       all:
         title: bill & ted
 
@@ -433,7 +433,7 @@ collections:
     file_poster: config/posters/Cabin Fever.png
     summary: Cabin Fever is a 2002 horror film series directed by Eli Roth and starring Rider Strong, Jordan Ladd, and James DeBello. The movie follows a group of college students who rent a cabin in the woods for a vacation, only to become infected with a flesh-eating virus that causes horrific symptoms.
     tmdb_collection: 201576
-    plex_search:
+    library_search:
       all:
         title: cabin fever
         genre: horror
@@ -442,7 +442,7 @@ collections:
     template: { name: Franchise }
     summary: Child's Play (also called Chucky) is an American horror franchise that comprises eight slasher films created by Don Mancini. The films mainly focus on Chucky (voiced by Brad Dourif in the original films and Mark Hamill in the reboot), a notorious serial killer who frequently escapes death by performing a voodoo ritual to transfer his soul into a Good Guys doll.
     file_poster: config/posters/Childs Play.jpeg
-    plex_search:
+    library_search:
       any:
         title:
           - child's play
@@ -452,7 +452,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Children of the Corn.png
     summary: Children of the Corn is a 1984 horror film directed by Fritz Kiersch and based on a short story by Stephen King. The movie follows a young couple, Burt and Vicky, who become stranded in a small Nebraska town where all of the adults have been murdered by a group of children who worship a mysterious deity called He Who Walks Behind the Rows.
-    plex_search:
+    library_search:
       all:
         title: children of the corn
 
@@ -478,7 +478,7 @@ collections:
     template: { name: Franchise }
     summary: Cloverfield is an American science fiction horror anthology film series and media franchise created and produced by J. J. Abrams consisting of three films. The franchise as a whole deals with creatures from other dimensions attacking Earth throughout various decades, all as a repercussion of an experiment by an astronaut team aboard the Cloverfield Station in outer-space.
     file_poster: config/posters/Cloverfield.jpeg
-    plex_search:
+    library_search:
       all:
         title: cloverfield
 
@@ -492,7 +492,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Code 8.png
     summary: A super-powered construction worker falls in with a group of criminals in order to raise the funds to help his ill mother.
-    plex_search:
+    library_search:
       all:
         title: code 8
 
@@ -506,7 +506,7 @@ collections:
     template: { name: Franchise }
     summary: Conan the Barbarian is a fictional sword and sorcery hero who originated in pulp magazines and has since been adapted to several films (including Conan the Barbarian and Conan the Destroyer). The character was created by writer Robert E. Howard in 1932 for a series of fantasy stories published in Weird Tales magazine.
     file_poster: config/posters/Conan the Barbarian.jpeg
-    plex_search:
+    library_search:
       all:
         title: conan the barbarian
 
@@ -514,7 +514,7 @@ collections:
     template: { name: Franchise }
     summary: The series is about a group of malevolent carnivorous extraterrestrials called Critters that have the power to roll into balls similar to hedgehogs and form into a giant sphere that can roll across a landscape. The individual Krites resemble small animals that are furry and spiky with large mouths filled with rows of sharp teeth.
     file_poster: config/posters/Critters.jpeg
-    plex_search:
+    library_search:
       all:
         title: critters
 
@@ -522,7 +522,7 @@ collections:
     template: { name: Franchise }
     summary: Carrie is an American horror media franchise, based on the 1974 novel of the same name by author Stephen King.
     file_poster: config/posters/Carrie.jpeg
-    plex_search:
+    library_search:
       all:
         title: carrie
 
@@ -530,7 +530,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Captain Underpants.png
     summary: Captain Underpants is a 2017 animated superhero comedy film based on the children's book series of the same name by Dav Pilkey. The movie follows two mischievous fourth-graders, George Beard and Harold Hutchins, who hypnotize their mean-spirited principal, Mr. Krupp, into believing that he is Captain Underpants, the superhero from their comic books.
-    plex_search:
+    library_search:
       all:
         title: Captain Underpants
 
@@ -538,7 +538,7 @@ collections:
     template: { name: Franchise }
     summary: The Christmas Chronicles is a 2018 American Christmas comedy film directed by Clay Kaytis from a screenplay by Matt Lieberman.
     file_poster: config/posters/The Christmas Chronicles.png
-    plex_search:
+    library_search:
       all:
         title: the christmas chronicles
 
@@ -552,7 +552,7 @@ collections:
     template: { name: Franchise }
     summary: The Charlie's Angels movie series is a franchise that began with the original television series in the 1970s and has since expanded into several movies. The concept revolves around a trio of highly skilled female detectives who work for the enigmatic Charlie Townsend.
     file_poster: config/posters/Charlies Angels.png
-    plex_search:
+    library_search:
       all:
         title: charlie's angels
 
@@ -560,7 +560,7 @@ collections:
     template: { name: Franchise }
     summary: The Cheech & Chong movie series is a comedy franchise featuring the comedy duo of Cheech Marin and Tommy Chong. Known for their cannabis-themed humor, the films often revolve around their misadventures and counter-culture antics.
     file_poster: config/posters/Cheech & Chong.jpeg
-    plex_search:
+    library_search:
       all:
         title: Cheech Chong
 
@@ -604,7 +604,7 @@ collections:
     template: { name: Franchise }
     summary: Crocodile Dundee is a series of action comedy films centered on a crocodile hunter named Michael J. Crocodile Dundee.
     file_poster: config/posters/Crocodile Dundee.png
-    plex_search:
+    library_search:
       all:
         title: crocodile dundee
 
@@ -612,7 +612,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/The Crow.png
     summary: The Crow is a 1994 supernatural action film directed by Alex Proyas. The movie is based on the comic book series of the same name by James O'Barr. The film follows Eric Draven, a musician who is murdered along with his fiancée on the eve of their wedding. A year later, he is resurrected by a crow to seek revenge on the gang of criminals who killed him and his fiancée.
-    plex_search:
+    library_search:
       all:
         title: the crow
         genre: horror
@@ -621,7 +621,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/The Cutting Edge.png
     summary: The Cutting Edge is a 1992 romantic comedy film directed by Paul Michael Glaser. The movie follows the unlikely pairing of a former hockey player, Doug Dorsey, and a wealthy figure skater, Kate Moseley, as they team up to train for the pairs figure skating competition at the Winter Olympics.
-    plex_search:
+    library_search:
       all:
         title: the cutting edge
 
@@ -629,7 +629,7 @@ collections:
     template: { name: Franchise }
     summary: All three Cube films are centered, with slight variations, on the same science-fictional setting a gigantic, mechanized cubical structure of unknown purpose and origin, made up of numerous smaller cubical rooms, in which most or all of the principal characters inexplicably awaken.
     file_poster: config/posters/Cube.png
-    plex_search:
+    library_search:
       all:
         title: cube
         genre: mystery
@@ -650,7 +650,7 @@ collections:
     template: { name: Franchise }
     summary: Death Wish franchise is an American action-crime-drama film series based on the 1972 novel by Brian Garfield. The films follow the character Paul Kersey, portrayed by Charles Bronson.
     file_poster: config/posters/Death Wish.png
-    plex_search:
+    library_search:
       all:
         title: death wish
 
@@ -706,7 +706,7 @@ collections:
     template: { name: Franchise }
     summary: The Detective Conan movie series consists of multiple films based on the manga series of the same name by Gosho Aoyama. The movies follow the adventures of Conan Edogawa, a high school student who is shrunk to the size of a child and can solve complex mysteries.
     file_poster: config/posters/Detective Conan.png
-    plex_search:
+    library_search:
       any:
         title:
           - Detective conan
@@ -716,7 +716,7 @@ collections:
     template: { name: Franchise }
     summary: The Deuce Bigalow movie series consists of two comedy films starring Rob Schneider as the titular character, Deuce Bigalow. The movies follow the misadventures of Deuce, an unlikely male gigolo who gets into hilarious and awkward situations.
     file_poster: config/posters/Deuce Bigalow.png
-    plex_search:
+    library_search:
       all:
         title: Deuce Bigalow
 
@@ -730,7 +730,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/The Dirty Dozen.png
     summary: The Dirty Dozen is a classic American war film released in 1967. The movie features a group of convicted criminals who are given a chance to avoid long prison sentences by carrying out a suicide mission during World War II. The group is led by Major John Reisman, played by Lee Marvin, and includes characters played by Charles Bronson, Donald Sutherland, and Jim Brown, among others.
-    plex_search:
+    library_search:
       all:
         title: the dirty dozen
 
@@ -738,7 +738,7 @@ collections:
     template: { name: Franchise }
     summary: Django is a fictional character who appears in a number of Spaghetti Western films.
     file_poster: config/posters/Django.png
-    plex_search:
+    library_search:
       all:
         title: django
         genre: western
@@ -753,7 +753,7 @@ collections:
     template: { name: Franchise }
     summary: Dumb and Dumber is a series of comedy films starring Jim Carrey and Jeff Daniels. The films have been released from 1994 to 2014.
     file_poster: config/posters/Dumb and Dumber.jpeg
-    plex_search:
+    library_search:
       all:
         title: dumb and dumber
 
@@ -761,7 +761,7 @@ collections:
     template: { name: Franchise }
     summary: Dune, also known as the Dune Chronicles, is an American science fiction media franchise that originated with the 1965 novel Dune by Frank Herbert and has continued to add new publications.
     file_poster: config/posters/Dune.png
-    plex_search:
+    library_search:
       all:
         title: dune
         genre: science fiction
@@ -770,7 +770,7 @@ collections:
     template: { name: Franchise }
     summary: The Dr. Dolittle film series consists of feature-length family films, based on the book series written by Hugh Lofting, Doctor Dolittle. The plot of each respective film follows the titular characters' adventures given their abilities to communicate with animals.
     file_poster: config/posters/Dr. Dolittle.jpg
-    plex_search:
+    library_search:
       all:
         title: dolittle
 
@@ -778,7 +778,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Dracula.png
     summary: Dracula is a popular horror film series that is based on the iconic vampire character created by Bram Stoker. The series has had many adaptations and iterations over the years, but one of the most popular and enduring is the series of movies produced by Universal Studios in the 1930s and 1940s.
-    plex_search:
+    library_search:
       all:
         title: dracula
 
@@ -786,7 +786,7 @@ collections:
     template: { name: Franchise }
     summary: Dragonheart is a fantasy action-adventure film series consisting of 5 movies directed by Rob Cohen and written by Charles Edward Pogue based on a story created by him and Patrick Read Johnson.
     file_poster: config/posters/DragonHeart.jpg
-    plex_search:
+    library_search:
       all:
         title: dragonheart
 
@@ -795,7 +795,7 @@ collections:
     summary: Evil Dead is an American horror film franchise created by Sam Raimi consisting of four feature films and a television series. The series revolves around the Necronomicon Ex-Mortis, an ancient Sumerian text which wreaks havoc upon a group of cabin inhabitants in a wooded area in Tennessee (later confirmed to be Elk Rapids in Michigan).
     file_poster: config/posters/Evil Dead.jpeg
     tmdb_collection: 1960
-    plex_search:
+    library_search:
       all:
         title: evil dead
 
@@ -809,7 +809,7 @@ collections:
     template: { name: Franchise }
     summary: The Equalizer is an American spy thriller franchise initially co-created by Michael Sloan and Richard Lindheim, and originating with a CBS television series from 1985 to 1989, starring Edward Woodward.
     file_poster: config/posters/The Equalizer.jpeg
-    plex_search:
+    library_search:
       all:
         title: the equalizer
 
@@ -817,7 +817,7 @@ collections:
     template: { name: Franchise }
     summary: Enola Holmes is a mystery film series based on the first book in the young adult fiction series of the same name by Nancy Springer. The story is about the teenage sister of the already-famous Sherlock Holmes, who travels to London to find her missing mother but ends up on a thrilling adventure, pairing up with a runaway lord as they attempt to solve a mystery that threatens the entire country.
     file_poster: config/posters/Enola Holmes.png
-    plex_search:
+    library_search:
       all:
         title: enola holmes
 
@@ -855,7 +855,7 @@ collections:
     template: { name: Franchise }
     summary: The Expendables is an American series of ensemble action films written by and starring Sylvester Stallone and originally created by David Callaham. The film series itself was created to pay homage to the blockbuster action films of the 1980s and '90s and also pays gratitude to the action stars of those decades, as well as more recent stars in action.
     file_poster: config/posters/The Expendables.jpg
-    plex_search:
+    library_search:
       all:
         title: the expendables
 
@@ -863,7 +863,7 @@ collections:
     template: { name: Franchise }
     summary: The Father of the Bride franchise consists of a series of released comedy and romantic comedy films, based on the premise of the 1949 novel of the same name. The film adaptations respectively depict the events of wedding preparations from the point of view of an overly-protective father, and his growing realizations that his daughter has grown.
     file_poster: config/posters/Father of the Bride.png
-    plex_search:
+    library_search:
       all:
         title: father of the bride
 
@@ -892,7 +892,7 @@ collections:
     template: { name: Franchise }
     summary: The film series of The Fly is a sequence of science fiction-horror films, consisting of an original series started in 1958 and a remake series made in the 1980s. The first film of the series, The Fly, was produced and distributed by 20th Century Fox in 1958 as a colour film.
     file_poster: config/posters/The Fly.png
-    plex_search:
+    library_search:
       all:
         title: the fly
         genre: horror
@@ -901,7 +901,7 @@ collections:
     template: { name: Franchise }
     summary: The French Connection is a 1971 American crime action thriller film directed by William Friedkin. The screenplay, written by Ernest Tidyman, is based on Robin Moore's 1969 book of the same name.
     file_poster: config/posters/French Connection.png
-    plex_search:
+    library_search:
       all:
         title: french connection
 
@@ -909,7 +909,7 @@ collections:
     template: { name: Franchise }
     summary: The Fantozzi movie series is an Italian comedy franchise based on the character Ugo Fantozzi, created by Paolo Villaggio. The movies follow the hapless and unlucky Fantozzi as he navigates various absurd and comical situations in his daily life.
     file_poster: config/posters/Fantozzi.png
-    plex_search:
+    library_search:
       all:
         title: fantozzi
 
@@ -923,7 +923,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Frankenstein.png
     summary: The Frankenstein movie series is based on the classic novel by Mary Shelley and follows the story of Dr. Victor Frankenstein and his creation, a monster made of reanimated body parts. The series has been adapted into numerous films, with various interpretations of the story and characters.
-    plex_search:
+    library_search:
       all:
         title: Frankenstein
 
@@ -949,7 +949,7 @@ collections:
     template: { name: Franchise }
     summary: Free Willy is a media franchise from Warner Bros that started with the 1993 film Free Willy that went on to become a sleeper hit at the box office. The original series primarily follows an orphan named Jesse who befriends a killer whale named Willy and eventually develops a strong connection.
     file_poster: config/posters/Free Willy.jpg
-    plex_search:
+    library_search:
       all:
         title: free willy
 
@@ -963,7 +963,7 @@ collections:
     template: { name: Franchise }
     summary: Friday the 13th is an American horror franchise that comprises twelve slasher films. The franchise mainly focuses on the fictional character Jason Voorhees, who drowned as a boy at Camp Crystal Lake due to the negligence of the camp staff. Decades later, the lake is rumored to be cursed and is the setting for a series of mass murders.
     file_poster: config/posters/Friday the 13th.png
-    plex_search:
+    library_search:
       any:
         title:
           - friday the 13th
@@ -973,7 +973,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Fright Night.png
     summary: Fright Night is a horror comedy movie released in 1985. The film follows a teenager named Charley Brewster, who becomes convinced that his neighbor Jerry Dandridge is a vampire. However, no one believes him, including his girlfriend and his best friend. Desperate to prove the truth, Charley enlists the help of a horror TV show host, Peter Vincent, who is an expert in the occult.
-    plex_search:
+    library_search:
       all:
         title: fright night
 
@@ -981,7 +981,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/From Dusk Till Dawn.jpg
     summary: From Dusk till Dawn is a 1996 American black comedy horror crime film directed by Robert Rodriguez and written by Quentin Tarantino. It stars George Clooney, Tarantino, Harvey Keitel and Juliette Lewis. After enjoying modest success at the box office, it has since become a cult film. It was followed by two direct to video prequels.
-    plex_search:
+    library_search:
       all:
         title: from dusk till dawn
 
@@ -989,7 +989,7 @@ collections:
     template: { name: Franchise }
     summary: G.I. Joe is a military science fiction action film series, based on Hasbro's G.I. Joe toy, comic, and media franchises. Development for the first film began in 2003, but when the United States launched the invasion of Iraq in March 2003, Hasbro suggested adapting the Transformers instead. In 2009, the first film was released.
     file_poster: config/posters/G.I. Joe.jpg
-    plex_search:
+    library_search:
       all:
         title: g.i. joe
 
@@ -997,7 +997,7 @@ collections:
     template: { name: Franchise }
     summary: The Ghostbusters franchise, consists of American supernatural horror-comedies, based on an original concept created by Dan Aykroyd and Harold Ramis in 1984. The plot ostensibly centers around a group of eccentric New York City scientists who investigate, encounter, and capture ghosts, paranormal manifestations, demigods and demons. The franchise expanded with licensed action figures, books, comic books, video games, television series, theme park attractions, and other original Ghostbusters-themed products.
     file_poster: config/posters/Ghostbusters.jpeg
-    plex_search:
+    library_search:
       all:
         title: ghostbusters
 
@@ -1005,7 +1005,7 @@ collections:
     template: { name: Franchise }
     summary: The Ginger Snaps movie series is a Canadian horror franchise that focuses on the story of two teenage sisters, Ginger and Brigitte Fitzgerald, and their encounters with supernatural and lycanthropic themes.
     file_poster: config/posters/Ginger Snaps.png
-    plex_search:
+    library_search:
       all:
         title: ginger snaps
 
@@ -1043,7 +1043,7 @@ collections:
     template: { name: Franchise }
     summary: The Godzilla film series, originating from Japan's Toho Studios in 1954, is one of the longest-running film franchises in history. It centers around Godzilla, a giant prehistoric sea monster awakened and empowered by nuclear radiation.
     file_poster: config/posters/Godzilla.png
-    plex_search:
+    library_search:
       all:
         title: godzilla
 
@@ -1075,7 +1075,7 @@ collections:
     template: { name: Franchise }
     summary: The Godfather is an American film series that consists of three crime drama films directed by Francis Ford Coppola inspired by the novel of the same name by Italian American author Mario Puzo. The series follows the trials of the Corleone family, Italian Americans whose patriarch, Vito Corleone, rises to be a major figure in American organized crime.
     file_poster: config/posters/The Godfather.jpeg
-    plex_search:
+    library_search:
       all:
         title: the godfather
 
@@ -1119,7 +1119,7 @@ collections:
     template: { name: Franchise }
     summary: Hellboy is a 2004 American superhero film directed by Guillermo del Toro and loosely based on the Dark Horse Comics graphic novel Hellboy Seed of Destruction by Mike Mignola. Ron Perlman stars as Hellboy, alongside Selma Blair, Jeffrey Tambor, Karel Roden, Rupert Evans, and John Hurt in supporting roles.
     file_poster: config/posters/Hellboy.jpeg
-    plex_search:
+    library_search:
       all:
         title: hellboy
 
@@ -1127,7 +1127,7 @@ collections:
     template: { name: Franchise }
     summary: Hell House LLC is a American found footage horror film series written and directed by Stephen Cognetti and produced by Fbi Films. The film, shot as a documentary, follows a group of Halloween haunted house creators as they prepare for the 2009 opening of their popular haunted attraction, Hell House.
     file_poster: config/posters/Hell House LLC.jpg
-    plex_search:
+    library_search:
       all:
         title: hell house llc
 
@@ -1135,7 +1135,7 @@ collections:
     template: { name: Franchise }
     summary: Hellraiser is a British horror film franchise is based on the novella The Hellbound Heart by Clive Barker. The films continually features the Cenobite Pinhead. The series’ storyline focuses on a puzzle box that opens a gateway to the Hell-like realm of the Cenobites, an order of formerly human monsters who harvest human souls to torture in sadomasochistic experiments.
     file_poster: config/posters/Hellraiser.jpg
-    plex_search:
+    library_search:
       all:
         title: hellraiser
 
@@ -1143,7 +1143,7 @@ collections:
     template: { name: Franchise }
     summary: The Hills Have Eyes is an American horror franchise that consists of five slasher films, as well as a graphic novel and merchandise. The first film was released in 1977, The Hills Have Eyes; the series was rebooted in a 2006 remake.
     file_poster: config/posters/The Hills Have Eyes.jpg
-    plex_search:
+    library_search:
       all:
         title: the hills have eyes
 
@@ -1169,7 +1169,7 @@ collections:
     template: { name: Franchise }
     summary: Happy Death Day is a 2017 American black comedy slasher film directed by Christopher Landon, and written by Scott Lobdell.
     file_poster: config/posters/Happy Death Day.jpeg
-    plex_search:
+    library_search:
       all:
         title: happy death day
 
@@ -1177,7 +1177,7 @@ collections:
     template: { name: Franchise }
     summary: The Hitcher is a 1986 American road thriller film directed by Robert Harmon and written by Eric Red.
     file_poster: config/posters/The Hitcher.jpg
-    plex_search:
+    library_search:
       all:
         title: the hitcher
 
@@ -1191,7 +1191,7 @@ collections:
     template: { name: Franchise }
     summary: Home Alone is a series of American Christmas family comedy films, the films revolve around the adventures surrounding children who find themselves alone during the holiday season and are faced with the challenge of defending their family's house or themselves from invading burglars and criminals.
     file_poster: config/posters/Home Alone.png
-    plex_search:
+    library_search:
       all:
         title: home alone
         genre: comedy
@@ -1200,7 +1200,7 @@ collections:
     template: { name: Franchise }
     summary: Horrible Bosses is a 2011 American black comedy film directed by Seth Gordon, written by Michael Markowitz, John Francis Daley, and Jonathan Goldstein, from a story by Markowitz.
     file_poster: config/posters/Horrible Bosses.png
-    plex_search:
+    library_search:
       all:
         title: horrible bosses
 
@@ -1208,7 +1208,7 @@ collections:
     template: { name: Franchise }
     summary: House on Haunted Hill is a 1959 American horror film produced and directed by William Castle, written by Robb White and starring Vincent Price, Carol Ohmart, Richard Long, Alan Marshal, Carolyn Craig and Elisha Cook Jr.
     file_poster: config/posters/House on Haunted Hill.png
-    plex_search:
+    library_search:
       all:
         title: house on haunted hill
 
@@ -1222,7 +1222,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/The Human Centipede.png
     summary: The Human Centipede is a body horror film series created by Dutch filmmaker Tom Six. The series consists of three films, the first of which premiered in 2009 and the last of which premiered in 2015. The films focus on people being connected against their will to form one single digestive tract.
-    plex_search:
+    library_search:
       all:
         title: human centipede
 
@@ -1230,7 +1230,7 @@ collections:
     template: { name: Franchise }
     summary: The Hunger Games film series consists of four science fiction dystopian adventure films based on The Hunger Games trilogy of novels, by the American author Suzanne Collins.
     file_poster: config/posters/The Hunger Games.jpg
-    plex_search:
+    library_search:
       all:
         title: the hunger games
 
@@ -1244,7 +1244,7 @@ collections:
     template: { name: Franchise }
     summary: Infernal Affairs is a 2002 Hong Kong crime thriller film. It tells the story of a police officer who infiltrates a Triad, and another officer secretly working for the same gang. It is the first in the Infernal Affairs series and is followed by Infernal Affairs II and Infernal Affairs III.
     file_poster: config/posters/Infernal Affairs.jpeg
-    plex_search:
+    library_search:
       all:
         title: infernal affairs
 
@@ -1252,7 +1252,7 @@ collections:
     template: { name: Franchise }
     summary: I Know What You Did Last Summer is a horror film franchise consisting of three slasher films and one television series, loosely based on the novel of the same name by Lois Duncan.
     file_poster: config/posters/I Know What You Did Last Summer.png
-    plex_search:
+    library_search:
       all:
         title: i know what you did last summer
 
@@ -1260,7 +1260,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/I Spit on Your Grave.png
     summary: I Spit on Your Grave is a 1978 horror film directed by Meir Zarchi. The movie follows a young woman named Jennifer Hills, played by Camille Keaton, who retreats to a cabin in the woods to work on her writing. However, a group of local men brutally assault and rape her, leaving her for dead. She survives and seeks revenge on her attackers, using her cunning and physical strength to systematically take them down.
-    plex_search:
+    library_search:
       all:
         title: I Spit on Your Grave
 
@@ -1274,7 +1274,7 @@ collections:
     template: { name: Franchise }
     summary: Independence Day is a franchise of American science fiction action films that started with Independence Day in 1996, which was followed by the sequel, Independence Day Resurgence in 2016.
     file_poster: config/posters/Independence Day.jpeg
-    plex_search:
+    library_search:
       all:
         title: independence day
 
@@ -1282,7 +1282,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Iron Monkey.png
     summary: Iron Monkey is a Hong Kong action film directed by Yuen Woo-ping. It is set in the late Qing Dynasty, and follows the story of a masked vigilante known as the Iron Monkey, who steals from the corrupt officials and gives to the poor. The movie focuses on the Iron Monkey's clash with a corrupt governor and a physician named Wong Kei-ying, who is mistakenly arrested as the Iron Monkey. The two eventually team up to defeat the corrupt officials and restore justice to the town. The film is notable for its fast-paced action sequences and acrobatic martial arts choreography.
-    plex_search:
+    library_search:
       all:
         title: Iron Monkey
 
@@ -1296,7 +1296,7 @@ collections:
     template: { name: Franchise }
     summary: Insidious is a series of American horror films created by James Wan and Leigh Whannell. There are four films in the franchise Insidious (2010), Insidious Chapter 2 (2013), Insidious Chapter 3 (2015) and Insidious The Last Key (2018) which have grossed a total of $539 million worldwide on a combined budget of $26.5 million.
     file_poster: config/posters/Insidious.jpeg
-    plex_search:
+    library_search:
       all:
         title: insidious
 
@@ -1305,7 +1305,7 @@ collections:
     summary: Ip Man is a series of Hong Kong biographical martial arts films starting with Ip Man in 2008 and followed by two sequels – Ip Man 2 (2010) and Ip Man 3 (2015). All three films are directed by Wilson Yip, written by Edmond Wong, produced by Raymond Wong and star Donnie Yen.
     file_poster: config/posters/IP Man.jpeg
     tmdb_movie: 44865
-    plex_search:
+    library_search:
       all:
         title: ip man
 
@@ -1328,7 +1328,7 @@ collections:
     tmdb_movie:
       - 541671
       - 1290912
-    plex_search:
+    library_search:
       all:
         title: john wick
 
@@ -1336,7 +1336,7 @@ collections:
     template: { name: Franchise }
     summary: Jack Reacher is a 2012 American action thriller film. It is an adaptation of Lee Child's 2005 novel One Shot.
     file_poster: config/posters/Jack Reacher.jpeg
-    plex_search:
+    library_search:
       all:
         title: jack reacher
 
@@ -1356,7 +1356,7 @@ collections:
     template: { name: Franchise }
     summary: The Jeepers Creepers film series consists of American horror movies, based on characters created by Victor Salva. The antagonist in each of these films is the Creeper, a demonic serial killer played by Jonathan Breck. The first film, starring Gina Philips and Justin Long, was a commercial success at the box office in 2001 and received somewhat positive reviews from critics, earning a Saturn Award nomination for Best Horror Film. The sequels, which were made with larger budgets, were not well received. A fourth film, intended to be the first of a new trilogy with no involvement from Salva, was released in 2022.
     file_poster: config/posters/Jeepers Creepers.jpeg
-    plex_search:
+    library_search:
       all:
         title: jeepers creepers
 
@@ -1364,7 +1364,7 @@ collections:
     template: { name: Franchise }
     summary: Ju-On The Grudge is a Japanese-American horror franchise created by Takashi Shimizu. The Ju-On films revolve around a curse created in a house in Nerima, Tokyo (or Suginami in the American films) when Takeo Saeki, convinced that his wife Kayako was having an affair with another man, murdered her, their son Toshio and Toshio's pet cat in a jealous rage.
     file_poster: config/posters/Ju-On The Grudge.jpeg
-    plex_search:
+    library_search:
       any:
         title:
           - ju-on
@@ -1376,7 +1376,7 @@ collections:
     template: { name: Franchise }
     summary: Johnny English is a series of British action comedy films parodying the James Bond secret agent genre. It features Rowan Atkinson as the titular character, based on the screenplay was written by Neal Purvis, Robert Wade and William Davies.
     file_poster: config/posters/Johnny English.jpeg
-    plex_search:
+    library_search:
       all:
         title: johnny english
 
@@ -1390,7 +1390,7 @@ collections:
     template: { name: Franchise }
     summary: This franchise follows the adventures of various people who find themselves imperiled when playing a magic game of different types that will either unleash its dangerous elements into the real world or trap the players within the game itself. Ultimately, the only way to end the disruptions is to finish the game while enduring its resulting dangers with each succeeding move.
     file_poster: config/posters/Jumanji.png
-    plex_search:
+    library_search:
       all:
         title: jumanji
 
@@ -1416,7 +1416,7 @@ collections:
     template: { name: Franchise }
     summary: Kill Bill is a 2003 American martial arts film written and directed by Quentin Tarantino, based on a story by him and Uma Thurman.
     file_poster: config/posters/Kill Bill.png
-    plex_search:
+    library_search:
       all:
         title: kill bill
 
@@ -1430,7 +1430,7 @@ collections:
     template: { name: Franchise }
     summary: King Kong is an American media franchise featuring King Kong, a character initially created by Merian C. Cooper at RKO Radio Pictures and now owned by Warner Bros. (owners of 1933 film), Universal Pictures (owners of 2005 film) with more recent films being licensed to Legendary Pictures for production with Warner Bros.
     file_poster: config/posters/King Kong.jpeg
-    plex_search:
+    library_search:
       any:
         title:
           - king kong
@@ -1453,7 +1453,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Kickboxer.png
     summary: The Kickboxer movie series is a of action martial arts films that center around the sport of kickboxing. The series began in 1989 with the release of the first film and has since spawned several sequels and spin-offs.
-    plex_search:
+    library_search:
       all:
         title: kickboxer
 
@@ -1461,7 +1461,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/The Land Before Time.png
     summary: The Land Before Time is an animated movie franchise created by Universal Pictures and produced by Amblin Entertainment. The series began in 1988 with the release of the first film and has since expanded to include numerous sequels and a television series.
-    plex_search:
+    library_search:
       all:
         title: the land before time
 
@@ -1469,7 +1469,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Lake Placid.png
     summary: Lake Placid is a 1999 horror-comedy film directed by Steve Miner and starring Bill Pullman, Bridget Fonda, and Oliver Platt. The movie is centered around a giant man-eating crocodile that terrorizes a small town in Maine.
-    plex_search:
+    library_search:
       all:
         title: Lake placid
 
@@ -1483,7 +1483,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Legally Blonde.jpeg
     summary: Legally Blonde is a 2001 comedy film directed by Robert Luketic and starring Reese Witherspoon in the lead role. The movie follows the story of Elle Woods, a sorority girl who enrolls in law school at Harvard University in an attempt to win back her ex-boyfriend.
-    plex_search:
+    library_search:
       all:
         title: legally blonde
 
@@ -1491,7 +1491,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Le Gendarme.jpg
     summary: The Gendarme colelction is a series of French comic films created by Jean Girault and Richard Balducci, starring Louis de Funès as the protagonist Ludovic Cruchot, a sergeant of the gendarmerie.
-    plex_search:
+    library_search:
       all:
         title: le gendarme
 
@@ -1499,7 +1499,7 @@ collections:
     template: { name: Franchise }
     summary: Lethal Weapon is an American buddy cop action comedy media franchise created by Shane Black. It focuses on two Los Angeles Police Department (LAPD) detectives, Martin Riggs and Roger Murtaugh. The franchise consists of four films released between 1987 and 1998.
     file_poster: config/posters/Lethal Weapon.jpg
-    plex_search:
+    library_search:
       all:
         title: lethal Weapon
 
@@ -1519,7 +1519,7 @@ collections:
     template: { name: Franchise }
     summary: LEGO is a popular brand of interlocking plastic bricks, toys, and related products. The name LEGO is derived from the Danish words leg godt, which mean play well. LEGO bricks are designed for creative play and construction. They come in various shapes, sizes, and colors, and can be assembled to create a wide range of structures, vehicles, and more. LEGO sets often come with instructions for building specific models, but part of the appeal of LEGO is the freedom it gives to imagine and build your own creations. LEGO has expanded beyond just bricks and offers various themes and sets based on popular franchises like Star Wars, Harry Potter, and Marvel, as well as original creations like LEGO City and LEGO Technic. The company also produces video games, movies, and even theme parks based on the LEGO brand. The versatility and enduring popularity of LEGO make it a beloved toy for people of all ages, from children to adults.
     file_poster: config/posters/Lego.jpg
-    plex_search:
+    library_search:
       all:
         title: lego
 
@@ -1545,7 +1545,7 @@ collections:
     template: { name: Franchise }
     summary: The Dollars Trilogy is an Italian film series consisting of three Spaghetti Western films directed by Sergio Leone. The films are titled A Fistful of Dollars (1964), For a Few Dollars More (1965) and The Good, the Bad and the Ugly (1966). They were distributed by United Artists.
     file_poster: config/posters/The Man with no Name.png
-    plex_search:
+    library_search:
       all:
         director: sergio leone
         actor: clint eastwood
@@ -1566,7 +1566,7 @@ collections:
     template: { name: Franchise }
     summary: Mardock Scramble is a Japanese novel series written by Tow Ubukata. The first novel was published in Japan in May 2003, with the final novel published in July 2003.
     file_poster: config/posters/Mardock Scramble.jpg
-    plex_search:
+    library_search:
       all:
         title: mardock scramble
 
@@ -1580,7 +1580,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Miss Congeniality.png
     summary: Miss Congeniality is a 2000 action-comedy film directed by Donald Petrie and starring Sandra Bullock. The movie follows the story of Gracie Hart (Bullock), an FBI agent who goes undercover as a contestant in the Miss United States beauty pageant in order to prevent a potential terrorist attack.
-    plex_search:
+    library_search:
       all:
         title: Miss Congeniality
 
@@ -1618,7 +1618,7 @@ collections:
     template: { name: Franchise }
     summary: Men in Black (also known as MIB) is a series of American science fiction action comedy films directed by Barry Sonnenfeld, and based on Malibu / Marvel comic book series The Men in Black by Lowell Cunningham. The first film, Men in Black, was released in 1997, the second film, Men in Black II, in 2002, and the third film, Men in Black 3 was released in 2012.
     file_poster: config/posters/Men in Black.jpg
-    plex_search:
+    library_search:
       all:
         title: men in black
 
@@ -1626,7 +1626,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Mean Girls.png
     summary: Mean Girls is a 2004 teen comedy film directed by Mark Waters and written by Tina Fey. The movie stars Lindsay Lohan as Cady Heron, a 16-year-old homeschooled girl who moves to a new high school and falls in with a popular clique known as The Plastics.
-    plex_search:
+    library_search:
       all:
         title: mean girls
 
@@ -1652,7 +1652,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/The Mighty Ducks.png
     summary: The Mighty Ducks is a 1992 sports comedy film directed by Stephen Herek and starring Emilio Estevez. The movie follows the story of Gordon Bombay (Estevez), a hotshot lawyer who is sentenced to coach a youth hockey team as part of his community service after a drunk driving incident.
-    plex_search:
+    library_search:
       all:
         title: The Mighty Ducks
 
@@ -1666,7 +1666,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Middle-earth.png
     summary: The Middle-earth movie series includes The Lord of the Rings and The Hobbit trilogies and more, epic fantasy adventures based on the works of J.R.R. Tolkien. Set in a richly detailed world of elves, dwarves, wizards, and dark forces, the films follow heroic quests to destroy a powerful ring and reclaim a lost kingdom.
-    plex_search:
+    library_search:
       any:
         title:
           - lord of the rings
@@ -1701,7 +1701,7 @@ collections:
     template: { name: Franchise }
     summary: Mission Impossible is a series of a secret agent thriller films based on the popular television series. They chronicle the missions of a team of secret government agents known as the Impossible Missions Force under the leadership of Hunt.
     file_poster: config/posters/Mission Impossible.jpg
-    plex_search:
+    library_search:
       all:
         title: mission impossible
 
@@ -1709,7 +1709,7 @@ collections:
     template: { name: Franchise }
     summary: Mortal Kombat is an American series of martial arts action films based on the fighting video game series of the same name by Midway Games. The first film, Mortal Kombat, was released in 1995 and its sequel, Mortal Kombat Annihilation, was released in 1997.
     file_poster: config/posters/Mortal Kombat.png
-    plex_search:
+    library_search:
       all:
         title: mortal kombat
         genre.not: animation
@@ -1718,7 +1718,7 @@ collections:
     template: { name: Franchise }
     summary: The Mummy is the title of several horror-adventure film series centered on an ancient Egyptian priest who is accidentally resurrected, bringing with him a powerful curse, and the ensuing efforts of heroic archaeologists to stop him.
     file_poster: config/posters/The Mummy.jpg
-    plex_search:
+    library_search:
       all:
         title: the mummy
 
@@ -1726,7 +1726,7 @@ collections:
     template: { name: Franchise }
     summary: The Magic Mike movie series is a franchise of comedy-drama films that revolve around the world of male stripping and the lives of the performers involved.
     file_poster: config/posters/Magic Mike.jpg
-    plex_search:
+    library_search:
       all:
         title: magic mike
 
@@ -1734,7 +1734,7 @@ collections:
     template: { name: Franchise }
     summary: My Big Fat Greek Wedding is a 2002 Canadian-American romantic comedy film written by and starring Nia Vardalos and directed by Joel Zwick. The sequel, My Big Fat Greek Wedding 2 was released on March 25, 2016.
     file_poster: config/posters/My Big Fat Greek Wedding.jpg
-    plex_search:
+    library_search:
       all:
         title: my big fat greek wedding
 
@@ -1748,7 +1748,7 @@ collections:
     template: { name: Franchise }
     summary: The Nymphomaniac movie series consists of two films directed by Lars von Trier. It explores the life and sexual experiences of a self-diagnosed nymphomaniac named Joe.
     file_poster: config/posters/Nymphomaniac.png
-    plex_search:
+    library_search:
       all:
         title: nymphomaniac
 
@@ -1756,7 +1756,7 @@ collections:
     template: { name: Franchise }
     summary: The Naked Gun is a series of American crime comedy films, created by Zucker, Abrahams and Zucker. All three films are based on their earlier television series Police Squad!, which was cancelled after six episodes.
     file_poster: config/posters/The Naked Gun.jpg
-    plex_search:
+    library_search:
       all:
         title: naked gun
 
@@ -1769,7 +1769,7 @@ collections:
       - 11419
       - 5825
       - 11153
-    plex_search:
+    library_search:
       all:
         title: national lampoon
         title.not: van wilder
@@ -1784,7 +1784,7 @@ collections:
     template: { name: Franchise }
     summary: The Nutty Professor franchise consists of American science fiction-slapstick comedies, including three theatrical films, one straight-to-home video release, a musical stage play, and a theatrical reboot in development.
     file_poster: config/posters/The Nutty Professor.png
-    plex_search:
+    library_search:
       all:
         title: nutty professor
 
@@ -1792,7 +1792,7 @@ collections:
     template: { name: Franchise }
     summary: The NeverEnding Story is a West German-produced English language epic fantasy film series based on the 1979 novel of the same name by Michael Ende. The first film adapted the first half of the original novel, while the second half of the novel was used as the rough basis for the second film, The third film in the series has an original plot.
     file_poster: config/posters/The Neverending Story.jpg
-    plex_search:
+    library_search:
       all:
         title: the neverending story
 
@@ -1800,7 +1800,7 @@ collections:
     template: { name: Franchise }
     summary: Night at the Museum is a trilogy of fantasy-comedy films beginning in 2006 and ending in 2014. All three films, based on the children's book The Night at the Museum by Milan Trenc, are directed by Shawn Levy and written by Robert Ben Garant and Thomas Lennon. Starring Ben Stiller as a museum night security guard named Larry.
     file_poster: config/posters/Night at the Museum.png
-    plex_search:
+    library_search:
       all:
         title: night at the museum
 
@@ -1808,7 +1808,7 @@ collections:
     template: { name: Franchise }
     summary: Night of the Demons is an American comedy horror franchise consisting of four films. The original film, Night of the Demons, was released in 1988.
     file_poster: config/posters/Night of the Demons.jpg
-    plex_search:
+    library_search:
       all:
         title: night of the demons
 
@@ -1817,7 +1817,7 @@ collections:
     summary: A Nightmare on Elm Street is an American horror franchise that consists of nine slasher films. The series revolves around the fictional character Freddy Krueger, a former child killer who after being burned alive by the vengeful parents of his victims, returns from the grave to terrorize and kill the teenage residents of Springwood, Ohio in their dreams.
     file_poster: config/posters/A Nightmare on Elm Street.png
     tmdb_collection: 8581
-    plex_search:
+    library_search:
       all:
         title: freddy vs jason
 
@@ -1871,7 +1871,7 @@ collections:
     template: { name: Franchise }
     summary: The films are based around a family haunted by a demon that stalks, terrifies and ultimately murders several members of the family and other bystanders during the course of the films. The series makes use of production cameras set up and used like security cameras or other recording devices in an attempt to present the films as found footage.
     file_poster: config/posters/Paranormal Activity.jpeg
-    plex_search:
+    library_search:
       all:
         title: paranormal activity
 
@@ -1903,7 +1903,7 @@ collections:
     template: { name: Franchise }
     summary: A series of fantasy swashbuckler films based on Walt Disney's theme park ride of the same name. The films follow the adventures of Captain Jack Sparrow and take place in a fictional historical setting; a world ruled by the British Empire, the East India Trading Company and the Spanish Empire, with pirates representing freedom from the ruling powers.
     file_poster: config/posters/Pirates of the Carribean.jpg
-    plex_search:
+    library_search:
       all:
         title: pirates of caribbean
 
@@ -1911,7 +1911,7 @@ collections:
     template: { name: Franchise }
     summary: Planet of the Apes is an American science fiction film franchise about a world in which humans and intelligent apes clash for control. The franchise is based on French author Pierre Boulle's 1963 novel La Planète des singes, translated into English as Planet of the Apes or Monkey Planet.
     file_poster: config/posters/The Planet of the Apes.jpg
-    plex_search:
+    library_search:
       all:
         title: planet of the apes
 
@@ -1925,7 +1925,7 @@ collections:
     template: { name: Franchise }
     summary: Pacific Rim is a 2013 American science fiction monster film directed by Guillermo del Toro, starring Charlie Hunnam, Idris Elba, Rinko Kikuchi, Charlie Day, Robert Kazinsky, Max Martini, and Ron Perlman, and the first film in the Pacific Rim franchise.
     file_poster: config/posters/Pacific Rim.png
-    plex_search:
+    library_search:
       all:
         title: pacific rim
 
@@ -1939,7 +1939,7 @@ collections:
     template: { name: Franchise }
     summary: Percy Jackson & the Olympians is a two-film series based on the novel series of the same name by the author Rick Riordan.
     file_poster: config/posters/Percy Jackson.png
-    plex_search:
+    library_search:
       all:
         title: percy jackson
 
@@ -1947,7 +1947,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Pet Sematary.png
     summary: Pet Sematary is a 1983 horror novel by Stephen King, which was later adapted into a film in 1989 and then again in 2019. The story follows the Creed family who move into a house near a pet cemetery in rural Maine. After their cat is killed on a busy road, the family discovers a burial ground beyond the pet cemetery, where the dead can be brought back to life.
-    plex_search:
+    library_search:
       all:
         title: Pet Sematary
 
@@ -1999,7 +1999,7 @@ collections:
     template: { name: Franchise }
     summary: The Pitch Perfect movie series is a musical comedy franchise that follows the story of an all-female a cappella group known as the Barden Bellas.
     file_poster: config/posters/Pitch Perfect.png
-    plex_search:
+    library_search:
       all:
         title: pitch perfect
 
@@ -2007,7 +2007,7 @@ collections:
     template: { name: Franchise }
     summary: Power Rangers is an American entertainment and merchandising franchise built around a live-action superhero television series, based on the Japanese tokusatsu franchise Super Sentai. Produced first by Saban Entertainment, second by BVS Entertainment, later by Saban Brands, and today by SCG Power Rangers LLC and its parent company, Hasbro, the Power Rangers television series takes much of its footage from the Super Sentai television series, produced by Toei Company.
     file_poster: config/posters/Power Rangers.png
-    plex_search:
+    library_search:
       all:
         title: power Rangers
 
@@ -2018,7 +2018,7 @@ collections:
     tmdb_collection:
       - 399
       - 115762
-    plex_search:
+    library_search:
       all:
         title: predator killer
 
@@ -2050,7 +2050,7 @@ collections:
     template: { name: Franchise }
     summary: Re-Animator is an American film series consisting of three horror films. Loosely based on the 1922 serialized short story Herbert West–Reanimator by H. P. Lovecraft, the films follow the exploits of Herbert West, the inventor of a serum that can re-animate deceased bodies.
     file_poster: config/posters/Re-Animator.png
-    plex_search:
+    library_search:
       all:
         title: re-Animator
 
@@ -2058,7 +2058,7 @@ collections:
     template: { name: Franchise }
     summary: Rebel Moon is an epic sci-fi film series directed by Zack Snyder, known for his visually striking and action-packed storytelling. Set in a distant galaxy, the series follows a peaceful colony that is threatened by a tyrannical ruler, forcing them to recruit warriors from across the cosmos to mount a defense. Blending space opera with classic samurai and western influences, offers a unique, high-stakes adventure with a rich ensemble of characters and grand, visually stunning battles.
     file_poster: config/posters/Rebel Moon.png
-    plex_search:
+    library_search:
       all:
         title: rebel moon
 
@@ -2090,7 +2090,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Road House.png
     summary: Road House is a 1989 action film directed by Rowdy Herrington. The movie stars Patrick Swayze as Dalton, a professional bouncer who is hired to clean up a rough bar in a small Missouri town. Along the way, he becomes embroiled in a conflict with the corrupt local businessman who wants to keep the town under his control.
-    plex_search:
+    library_search:
       all:
         title: road house
 
@@ -2098,7 +2098,7 @@ collections:
     template: { name: Franchise }
     summary: RoboCop is an American science-fiction, action, superhero, cyberpunk, media franchise featuring the futuristic adventures of Alex Murphy, a Detroit, Michigan police officer, who is fatally wounded in the line of duty and transformed into a powerful cyborg, brand-named Robocop, at the behest of a powerful mega-corporation, Omni Consumer Products.
     file_poster: config/posters/Robocop.jpeg
-    plex_search:
+    library_search:
       all:
         title: robocop
 
@@ -2109,7 +2109,7 @@ collections:
     tmdb_collection:
       - 17255
       - 133352
-    plex_search:
+    library_search:
       all:
         title: raccoon city
 
@@ -2131,7 +2131,7 @@ collections:
     template: { name: Franchise }
     summary: Japanese period action-adventure film series focusing on fictional events that take place during the early Meiji period in Japan, telling the story of a wanderer named Himura Kenshin, formerly known as the assassin Hitokiri Battōsai.
     file_poster: config/posters/Rurouni Kenshin.png
-    plex_search:
+    library_search:
       all:
         title: rurouni kenshin
 
@@ -2139,7 +2139,7 @@ collections:
     template: { name: Franchise }
     summary: The Rush Hour franchise is a American action comedy films created by Ross LaManna and directed by Brett Ratner. All three films center on a pair of police detectives Hong Kong Police Force Chief Inspector Lee (Jackie Chan) and LAPD Detective James Carter (Chris Tucker), both of whom go on a series of misadventures often involving corrupt crime figures in Hong Kong and Los Angeles.
     file_poster: config/posters/Rush Hour.jpeg
-    plex_search:
+    library_search:
       all:
         title: rush hour
 
@@ -2147,7 +2147,7 @@ collections:
     template: { name: Franchise }
     summary: The Rise of the Footsoldier movie series is a British crime film franchise based on the real-life criminal activities and underworld events in the United Kingdom.
     file_poster: config/posters/Rise of the Footsoldier.png
-    plex_search:
+    library_search:
       all:
         title: rise of the footsoldier
 
@@ -2158,7 +2158,7 @@ collections:
     tmdb_collection:
       - 978457
       - 892413
-    plex_search:
+    library_search:
       all:
         title: robin hood
         title.not:
@@ -2205,7 +2205,7 @@ collections:
     template: { name: Franchise }
     summary: Saints and Soldiers is a war drama film series directed by Ryan Little and produced by Little and Adam Abel.
     file_poster: config/posters/Saints and Soldiers.jpg
-    plex_search:
+    library_search:
       all:
         title: saint and soldiers
 
@@ -2213,7 +2213,7 @@ collections:
     template: { name: Franchise }
     summary: The animated series Scooby-Doo has been adapted and appeared in several feature-length films since its debut in 1969, including the series of animated direct-to-video films that have been in production since 1998.
     file_poster: config/posters/Scooby-Doo!.png
-    plex_search:
+    library_search:
       all:
         title: Scoob
         title.not:
@@ -2228,7 +2228,7 @@ collections:
     tmdb_collection:
       - 633815
       - 86860
-    plex_search:
+    library_search:
       all:
         title: daphne & velma
 
@@ -2275,7 +2275,7 @@ collections:
     template: { name: Franchise }
     summary: Sinbad the Sailor is a fictional mariner and the hero of a story-cycle of Middle Eastern origin. He is described as hailing from Baghdad during the early Abbasid Caliphate (8th and 9th centuries A.D.). In the course of seven voyages throughout the seas of east Africa and south Asia, he has fantastic adventures in magical realms, encountering monsters and witnessing supernatural phenomena.
     file_poster: config/posters/Sinbad.png
-    plex_search:
+    library_search:
       all:
         title: sinbad
 
@@ -2283,7 +2283,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/The Street Fighter.png
     summary: The Street Fighter is a 1974 Japanese martial arts film directed by Shigehiro Ozawa. The movie stars Sonny Chiba as Terry Tsurugi, a mercenary and martial arts expert who is hired to kidnap a wealthy businessman's daughter. However, when the businessman refuses to pay Terry the full amount, Terry decides to take revenge and goes on a violent mission to destroy the businessman's crime syndicate.
-    plex_search:
+    library_search:
       all:
         title: The Street Fighter
 
@@ -2303,7 +2303,7 @@ collections:
     template: { name: Franchise }
     summary: Sleepaway Camp is a American slasher film series, and tells the story of a young girl sent to a summer camp that becomes the site of a series of murders shortly after her arrival.
     file_poster: config/posters/Sleepaway Camp.jpeg
-    plex_search:
+    library_search:
       all:
         title: sleepaway camp
 
@@ -2311,7 +2311,7 @@ collections:
     template: { name: Franchise }
     summary: The Slumber Party Massacre is a 1982 American slasher film series directed by Amy Holden Jones and written by Rita Mae Brown. Stars Michelle Michaels, Robin Stille, and Michael Villella. The film follows a high school senior who gathers her friends for a slumber party, unaware that an escaped power drill-wielding killer is loose in the neighborhood.
     file_poster: config/posters/Slumber Party Massacre.jpg
-    plex_search:
+    library_search:
       all:
         title: slumber party massacre
 
@@ -2319,7 +2319,7 @@ collections:
     template: { name: Franchise }
     summary: The Secret Garden is a 2020 British fantasy drama film based on the 1911 novel of the same name by Frances Hodgson Burnett, the fourth film adaptation of the novel.
     file_poster: config/posters/The Secret Garden.png
-    plex_search:
+    library_search:
       all:
         title: the secret garden
 
@@ -2327,7 +2327,7 @@ collections:
     template: { name: Franchise }
     summary: The Shaft franchise is a series of five action-crime feature films and seven television films, centered on a family of African-American police detectives all sharing the name John Shaft.
     file_poster: config/posters/Shaft.jpeg
-    plex_search:
+    library_search:
       all:
         title: shaft
 
@@ -2377,7 +2377,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Smokey and the Bandit.png
     summary: Smokey and the Bandit is a 1977 action comedy film directed by Hal Needham. The movie follows a truck driver named Bo Bandit Darville, played by Burt Reynolds, who is hired to transport a truckload of illegal beer from Texas to Georgia. Along the way, he picks up a runaway bride named Carrie, played by Sally Field, and attracts the attention of a determined and vengeful sheriff named Buford T. Justice, played by Jackie Gleason.
-    plex_search:
+    library_search:
       all:
         title: smokey and the bandit
 
@@ -2415,7 +2415,7 @@ collections:
     template: { name: Franchise }
     summary: The Super Mario Bros franchise is a popular video game series developed and published by Nintendo. It first debuted in 1985 with the release of the original Super Mario Bros game for the Nintendo Entertainment System (NES). The game follows the adventures of Mario, a plumber, and his brother Luigi as they navigate through various levels, defeat enemies, and rescue Princess Peach from the villainous Bowser.
     file_poster: config/posters/Super Mario Bros..jpg
-    plex_search:
+    library_search:
       all:
         title: super mario
 
@@ -2423,7 +2423,7 @@ collections:
     template: { name: Franchise }
     summary: Starship Troopers is an American military science fiction media franchise based on the 1959 novel of the same name by Robert A.
     file_poster: config/posters/Super Troopers.jpeg
-    plex_search:
+    library_search:
       all:
         title: super troopers
 
@@ -2431,7 +2431,7 @@ collections:
     template: { name: Franchise }
     summary: The Spy Kids franchise includes American spy family action-adventure comedies created by Robert Rodriguez. The plot follows adventures of Carmen and Juni Cortez, two children who become involved in their parents' espionage organization. The films include Latino themes, as Rodriguez is of Mexican descent.
     file_poster: config/posters/Spy Kids.png
-    plex_search:
+    library_search:
       all:
         title: spy kids
 
@@ -2439,7 +2439,7 @@ collections:
     template: { name: Franchise }
     summary: The Star Trek film series is the cinematic branch of the Star Trek media franchise, which began in 1966 as a weekly television series on NBC, running for three seasons until it was canceled in 1969 because of poor ratings. Reruns of the series proved to be wildly successful in syndication during the 1970s, which persuaded the series' then-owner, Paramount Pictures, to expand the franchise.
     file_poster: config/posters/Star Trek.jpeg
-    plex_search:
+    library_search:
       all:
         title: star trek
 
@@ -2447,7 +2447,7 @@ collections:
     template: { name: Franchise }
     file_poster: config/posters/Starship Troopers.png
     summary: Starship Troopers is a 1997 science-fiction action film directed by Paul Verhoeven, based on the novel of the same name by Robert A. Heinlein. The movie is set in the future, where Earth is at war with an insectoid alien race known as the Arachnids. The story follows a young man named Johnny Rico (played by Casper Van Dien), who joins the military after his girlfriend is killed in a bug attack.
-    plex_search:
+    library_search:
       all:
         title: starship troopers
 
@@ -2457,7 +2457,7 @@ collections:
     file_poster: config/posters/Star Wars.jpeg
     tmdb_movie: 1228710
     tmdb_collection: 10
-    plex_search:
+    library_search:
       all:
         title: star wars
 
@@ -2490,7 +2490,7 @@ collections:
     summary: The Texas Chainsaw Massacre is an American horror franchise consisting of eight slasher films. The franchise focuses on serial killer Leatherface and his psychotic family, who terrorize unsuspecting visitors to their territories in the desolate Texas countryside, typically killing and cannibalizing them.
     file_poster: config/posters/The Texas Chainsaw Massacre.jpg
     tmdb_collection: 111751
-    plex_search:
+    library_search:
       any:
         title:
           - leatherface
@@ -2524,7 +2524,7 @@ collections:
     template: { name: Franchise }
     summary: The Teenage Mutant Ninja Turtles movie series consists of several films based on the popular comic book and animated television series about four anthropomorphic turtles trained in the art of ninjutsu.
     file_poster: config/posters/Teenage Mutant Ninja Turtles.jpeg
-    plex_search:
+    library_search:
       all:
         title: Teenage Mutant Ninja Turtles
 
@@ -2544,7 +2544,7 @@ collections:
     template: { name: Franchise }
     summary: Tom and Jerry is an animated franchise of comedy short films created in 1940 by William Hanna and Joseph Barbera. The series centers on the rivalry between the titular characters of a cat named Tom and a mouse named Jerry.
     file_poster: config/posters/Tom and Jerry.jpg
-    plex_search:
+    library_search:
       all:
         title: tom jerry
 
@@ -2552,7 +2552,7 @@ collections:
     template: { name: Franchise }
     summary: Tomb Raider is a action-adventure film(s) based on the Tomb Raider video game series featuring the character Lara Croft, portrayed by Angelina Jolie and a new adaption with Alicia Vikander.
     file_poster: config/posters/Tomb Raider.png
-    plex_search:
+    library_search:
       all:
         title: tomb raider
 
@@ -2578,7 +2578,7 @@ collections:
     template: { name: Franchise }
     summary: Total Recall is a 1990 American science fiction action film directed by Paul Verhoeven, with a screenplay by Ronald Shusett, Dan O'Bannon, and Gary Goldman.
     file_poster: config/posters/Total Recall.jpeg
-    plex_search:
+    library_search:
       all:
         title: total recall
 
@@ -2616,7 +2616,7 @@ collections:
     template: { name: Franchise }
     summary: The two movies complement each other and can be watched in any order. They are based on Otono Yomoji’s Japanese science fiction romance novels, both of which were published on the same day on June 23, 2016.
     file_poster: config/posters/To Every You I've Loved Before & To Me The One Who Loved You.png
-    plex_search:
+    library_search:
       any:
         title:
           - to every
@@ -2633,7 +2633,7 @@ collections:
     summary: Transformers is a series of American science fiction action films based on the Transformers franchise which began in the 1980s.
     file_poster: config/posters/Transformers.png
     tmdb_collection: 8650
-    plex_search:
+    library_search:
       any:
         title:
           - transformers
@@ -2682,7 +2682,7 @@ collections:
     template: { name: Franchise }
     summary: Untold is a 2021 American biographical documentary films made for Netflix and directed by Chapman Way and Maclain Way.
     file_poster: config/posters/Untold.png
-    plex_search:
+    library_search:
       all:
         title: untold
         genre: documentary
@@ -2766,7 +2766,7 @@ collections:
     template: { name: Franchise }
     summary: When a Stranger Calls is an American film series that comprises three standalone psychological thriller horror films. The original film has gained a large cult following, with its first 20 minutes consistently regarded as one of the scariest opening scenes in movie history.
     file_poster: config/posters/When a Stranger Calls.png
-    plex_search:
+    library_search:
       all:
         title: when a stranger calls
 
@@ -2795,7 +2795,7 @@ collections:
     tmdb_collection:
       - 1241
       - 435259
-    plex_search:
+    library_search:
       all:
         title: harry potter
 
@@ -2856,7 +2856,7 @@ collections:
     summary: Batman is a 1989 American superhero film based on the DC Comics character. The film stars Jack Nicholson as the Joker and Michael Keaton as Bruce Wayne / Batman. The film takes place early in the title character's war on crime, and depicts a battle with the Joker.
     letterboxd_list: https://letterboxd.com/annyanatasha/list/batman/
     file_poster: config/posters/Batman Universe.png
-    plex_search:
+    library_search:
       any:
         title:
           - batman
@@ -2867,7 +2867,7 @@ collections:
     summary: A of all Conjuring Universe movies.
     file_poster: config/posters/Conjuring Universe.png
     letterboxd_list: https://letterboxd.com/kaminaari/list/conjuring-universe/
-    plex_search:
+    library_search:
       all:
         title: the conjuring
 
@@ -2933,7 +2933,7 @@ collections:
     template: { name: Franchise }
     summary: A superhero film series based on the Marvel Comics character Spider-Man. The series is centered on Peter Parker, an academically gifted but socially inept freelance photographer who gets bitten by a genetically modified spider and gains spider-like abilities, all of which he uses to fight crime as a spider-masked vigilante learning for himself that great power comes with great responsibility.
     file_poster: config/posters/Spider-Man Universe.png
-    plex_search:
+    library_search:
       all:
         title: spider-man
 
@@ -2942,7 +2942,7 @@ collections:
     summary: A superhero film series based on the Marvel Comics character Spider-Man. The series is centered on Peter Parker, an academically gifted but socially inept freelance photographer who gets bitten by a genetically modified spider and gains spider-like abilities, all of which he uses to fight crime as a spider-masked vigilante learning for himself that great power comes with great responsibility.
     file_poster: config/posters/Superman Universe.png
     letterboxd_list: https://letterboxd.com/bogdansth/list/ranked-superman-universe/
-    plex_search:
+    library_search:
       all:
         title: superman
         genre.not: animation

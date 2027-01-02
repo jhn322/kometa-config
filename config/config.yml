@@ -96,11 +96,6 @@ libraries:
   #     - file: config/1.1-Anime_Overlays_Rating.yml
   #     - file: config/1.1-Anime_Overlays_Resolution.yml
   #     - file: config/1.1-Anime_Overlays_Top.yml
-  # Audiobooks_Jellyfin:
-  #   library_name: Audiobooks
-  #   server: Jellyfin
-  #   collection_files:
-  #     - file: config/2-Audiobooks_Genres.yml
   # Movies_Jellyfin:
   #   library_name: Movies
   #   server: Jellyfin
@@ -120,13 +115,6 @@ libraries:
   #     - file: config/3.1-Movies_Overlays_Resolution.yml
   #     - file: config/3.1-Movies_Overlays_Subtitle.yml
   #     - file: config/3.1-Movies_Overlays_Top.yml
-  # Music_Jellyfin:
-  #   library_name: Music
-  #   server: Jellyfin
-  #   collection_files:
-  #     - file: config/4-Music.yml
-  #     - file: config/4-Music_Genres.yml
-  #     - file: config/4-Music_Separators.yml
   # Remux_Jellyfin:
   #   library_name: Remux
   #   server: Jellyfin
@@ -137,13 +125,6 @@ libraries:
   #     - file: config/5.1-Remux_Overlays_Audio.yml
   #     - file: config/5.1-Remux_Overlays_Rating.yml
   #     - file: config/5.1-Remux_Overlays_Top.yml
-  # Soundtracks_Jellyfin:
-  #   library_name: Soundtracks
-  #   server: Jellyfin
-  #   collection_files:
-  #     - file: config/6-Soundtracks.yml
-  #     - file: config/6-Soundtracks_Genres.yml
-  #     - file: config/6-Soundtracks_Separators.yml
   # TV_Jellyfin:
   #   library_name: TV
   #   server: Jellyfin
@@ -161,13 +142,6 @@ libraries:
   #     - file: config/7.1-TV_Overlays_Rating.yml
   #     - file: config/7.1-TV_Overlays_Resolution.yml
   #     - file: config/7.1-TV_Overlays_Top.yml
-  # Videos_Jellyfin:
-  #   library_name: Videos
-  #   server: Jellyfin
-  #   collection_files:
-  #     - file: config/8-Videos.yml
-  #   overlay_files:
-  #     - file: config/8.1-Videos_Overlays_Category
 settings:
   cache: true
   cache_expiration: 60
